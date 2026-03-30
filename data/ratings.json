@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-03-29T00:22:42+01:00",
+  "generated_at": "2026-03-30T19:53:19+00:00",
   "total_kvk_rounds": 11,
   "total_kingdoms": 1403,
   "rankings": [
@@ -39121,68 +39121,8 @@
       ]
     },
     {
-      "kingdom": 1100,
-      "rank": 404,
-      "final_rating": 63.7,
-      "prep": {
-        "base_elo": 41.1,
-        "form": 6.7,
-        "streak_factor": 4.8,
-        "effective_rating": 58.6,
-        "current_streak": 0,
-        "results": [
-          "W",
-          "W",
-          "L"
-        ]
-      },
-      "battle": {
-        "base_elo": 42.4,
-        "form": 10.0,
-        "streak_factor": 7.5,
-        "effective_rating": 65.9,
-        "current_streak": 3,
-        "results": [
-          "W",
-          "W",
-          "W"
-        ]
-      },
-      "experience": 6.0,
-      "total_kvks": 3,
-      "domination_modifier": 1.5,
-      "invasion_modifier": 0.0,
-      "dominations_last_5": 2,
-      "invasions_last_5": 0,
-      "match_history": [
-        "Win",
-        "Win",
-        "Battle"
-      ],
-      "rating_history": [
-        {
-          "kvk": 9,
-          "final_rating": 57.4,
-          "prep_effective": 56.9,
-          "battle_effective": 56.9
-        },
-        {
-          "kvk": 10,
-          "final_rating": 63.3,
-          "prep_effective": 61.8,
-          "battle_effective": 61.8
-        },
-        {
-          "kvk": 11,
-          "final_rating": 63.7,
-          "prep_effective": 58.6,
-          "battle_effective": 65.9
-        }
-      ]
-    },
-    {
       "kingdom": 1093,
-      "rank": 405,
+      "rank": 404,
       "final_rating": 63.7,
       "prep": {
         "base_elo": 42.4,
@@ -39237,6 +39177,66 @@
           "final_rating": 63.7,
           "prep_effective": 65.9,
           "battle_effective": 58.6
+        }
+      ]
+    },
+    {
+      "kingdom": 1100,
+      "rank": 405,
+      "final_rating": 63.7,
+      "prep": {
+        "base_elo": 41.1,
+        "form": 6.7,
+        "streak_factor": 4.8,
+        "effective_rating": 58.6,
+        "current_streak": 0,
+        "results": [
+          "W",
+          "W",
+          "L"
+        ]
+      },
+      "battle": {
+        "base_elo": 42.4,
+        "form": 10.0,
+        "streak_factor": 7.5,
+        "effective_rating": 65.9,
+        "current_streak": 3,
+        "results": [
+          "W",
+          "W",
+          "W"
+        ]
+      },
+      "experience": 6.0,
+      "total_kvks": 3,
+      "domination_modifier": 1.5,
+      "invasion_modifier": 0.0,
+      "dominations_last_5": 2,
+      "invasions_last_5": 0,
+      "match_history": [
+        "Win",
+        "Win",
+        "Battle"
+      ],
+      "rating_history": [
+        {
+          "kvk": 9,
+          "final_rating": 57.4,
+          "prep_effective": 56.9,
+          "battle_effective": 56.9
+        },
+        {
+          "kvk": 10,
+          "final_rating": 63.3,
+          "prep_effective": 61.8,
+          "battle_effective": 61.8
+        },
+        {
+          "kvk": 11,
+          "final_rating": 63.7,
+          "prep_effective": 58.6,
+          "battle_effective": 65.9
         }
       ]
     },
@@ -41536,7 +41536,7 @@
       ]
     },
     {
-      "kingdom": 1220,
+      "kingdom": 1195,
       "rank": 433,
       "final_rating": 63.3,
       "prep": {
@@ -41587,7 +41587,7 @@
       ]
     },
     {
-      "kingdom": 1195,
+      "kingdom": 1220,
       "rank": 434,
       "final_rating": 63.3,
       "prep": {
@@ -41716,7 +41716,7 @@
       ]
     },
     {
-      "kingdom": 1266,
+      "kingdom": 1221,
       "rank": 436,
       "final_rating": 63.3,
       "prep": {
@@ -41767,7 +41767,7 @@
       ]
     },
     {
-      "kingdom": 1294,
+      "kingdom": 1296,
       "rank": 437,
       "final_rating": 63.3,
       "prep": {
@@ -41818,11 +41818,11 @@
       ]
     },
     {
-      "kingdom": 1287,
+      "kingdom": 1294,
       "rank": 438,
       "final_rating": 63.3,
       "prep": {
-        "base_elo": 41.8,
+        "base_elo": 41.9,
         "form": 10.0,
         "streak_factor": 5.9,
         "effective_rating": 61.8,
@@ -41833,7 +41833,7 @@
         ]
       },
       "battle": {
-        "base_elo": 41.9,
+        "base_elo": 41.8,
         "form": 10.0,
         "streak_factor": 5.9,
         "effective_rating": 61.8,
@@ -41869,7 +41869,7 @@
       ]
     },
     {
-      "kingdom": 1296,
+      "kingdom": 1229,
       "rank": 439,
       "final_rating": 63.3,
       "prep": {
@@ -41920,11 +41920,11 @@
       ]
     },
     {
-      "kingdom": 1301,
+      "kingdom": 1266,
       "rank": 440,
       "final_rating": 63.3,
       "prep": {
-        "base_elo": 41.9,
+        "base_elo": 41.8,
         "form": 10.0,
         "streak_factor": 5.9,
         "effective_rating": 61.8,
@@ -41935,7 +41935,7 @@
         ]
       },
       "battle": {
-        "base_elo": 41.8,
+        "base_elo": 41.9,
         "form": 10.0,
         "streak_factor": 5.9,
         "effective_rating": 61.8,
@@ -41971,11 +41971,11 @@
       ]
     },
     {
-      "kingdom": 1221,
+      "kingdom": 1301,
       "rank": 441,
       "final_rating": 63.3,
       "prep": {
-        "base_elo": 41.8,
+        "base_elo": 41.9,
         "form": 10.0,
         "streak_factor": 5.9,
         "effective_rating": 61.8,
@@ -41986,7 +41986,7 @@
         ]
       },
       "battle": {
-        "base_elo": 41.9,
+        "base_elo": 41.8,
         "form": 10.0,
         "streak_factor": 5.9,
         "effective_rating": 61.8,
@@ -42022,11 +42022,11 @@
       ]
     },
     {
-      "kingdom": 1229,
+      "kingdom": 1287,
       "rank": 442,
       "final_rating": 63.3,
       "prep": {
-        "base_elo": 41.9,
+        "base_elo": 41.8,
         "form": 10.0,
         "streak_factor": 5.9,
         "effective_rating": 61.8,
@@ -42037,7 +42037,7 @@
         ]
       },
       "battle": {
-        "base_elo": 41.8,
+        "base_elo": 41.9,
         "form": 10.0,
         "streak_factor": 5.9,
         "effective_rating": 61.8,
@@ -59896,59 +59896,8 @@
       ]
     },
     {
-      "kingdom": 1256,
-      "rank": 647,
-      "final_rating": 58.8,
-      "prep": {
-        "base_elo": 42.0,
-        "form": 5.0,
-        "streak_factor": 3.8,
-        "effective_rating": 54.8,
-        "current_streak": 1,
-        "results": [
-          "L",
-          "W"
-        ]
-      },
-      "battle": {
-        "base_elo": 41.9,
-        "form": 10.0,
-        "streak_factor": 5.9,
-        "effective_rating": 61.8,
-        "current_streak": 2,
-        "results": [
-          "W",
-          "W"
-        ]
-      },
-      "experience": 4.0,
-      "total_kvks": 2,
-      "domination_modifier": 0.5,
-      "invasion_modifier": 0.0,
-      "dominations_last_5": 1,
-      "invasions_last_5": 0,
-      "match_history": [
-        "Battle",
-        "Win"
-      ],
-      "rating_history": [
-        {
-          "kvk": 10,
-          "final_rating": 49.0,
-          "prep_effective": 41.1,
-          "battle_effective": 56.9
-        },
-        {
-          "kvk": 11,
-          "final_rating": 58.8,
-          "prep_effective": 54.8,
-          "battle_effective": 61.8
-        }
-      ]
-    },
-    {
       "kingdom": 1242,
-      "rank": 648,
+      "rank": 647,
       "final_rating": 58.8,
       "prep": {
         "base_elo": 41.9,
@@ -59994,6 +59943,57 @@
           "final_rating": 58.8,
           "prep_effective": 61.8,
           "battle_effective": 54.8
+        }
+      ]
+    },
+    {
+      "kingdom": 1256,
+      "rank": 648,
+      "final_rating": 58.8,
+      "prep": {
+        "base_elo": 42.0,
+        "form": 5.0,
+        "streak_factor": 3.8,
+        "effective_rating": 54.8,
+        "current_streak": 1,
+        "results": [
+          "L",
+          "W"
+        ]
+      },
+      "battle": {
+        "base_elo": 41.9,
+        "form": 10.0,
+        "streak_factor": 5.9,
+        "effective_rating": 61.8,
+        "current_streak": 2,
+        "results": [
+          "W",
+          "W"
+        ]
+      },
+      "experience": 4.0,
+      "total_kvks": 2,
+      "domination_modifier": 0.5,
+      "invasion_modifier": 0.0,
+      "dominations_last_5": 1,
+      "invasions_last_5": 0,
+      "match_history": [
+        "Battle",
+        "Win"
+      ],
+      "rating_history": [
+        {
+          "kvk": 10,
+          "final_rating": 49.0,
+          "prep_effective": 41.1,
+          "battle_effective": 56.9
+        },
+        {
+          "kvk": 11,
+          "final_rating": 58.8,
+          "prep_effective": 54.8,
+          "battle_effective": 61.8
         }
       ]
     },
@@ -60208,7 +60208,7 @@
       ]
     },
     {
-      "kingdom": 1194,
+      "kingdom": 1295,
       "rank": 651,
       "final_rating": 58.8,
       "prep": {
@@ -60259,7 +60259,7 @@
       ]
     },
     {
-      "kingdom": 1295,
+      "kingdom": 1194,
       "rank": 652,
       "final_rating": 58.8,
       "prep": {
@@ -60571,59 +60571,8 @@
       ]
     },
     {
-      "kingdom": 1250,
-      "rank": 656,
-      "final_rating": 58.7,
-      "prep": {
-        "base_elo": 41.9,
-        "form": 10.0,
-        "streak_factor": 5.9,
-        "effective_rating": 61.8,
-        "current_streak": 2,
-        "results": [
-          "W",
-          "W"
-        ]
-      },
-      "battle": {
-        "base_elo": 41.9,
-        "form": 5.0,
-        "streak_factor": 3.8,
-        "effective_rating": 54.7,
-        "current_streak": 1,
-        "results": [
-          "L",
-          "W"
-        ]
-      },
-      "experience": 4.0,
-      "total_kvks": 2,
-      "domination_modifier": 0.5,
-      "invasion_modifier": 0.0,
-      "dominations_last_5": 1,
-      "invasions_last_5": 0,
-      "match_history": [
-        "Preparation",
-        "Win"
-      ],
-      "rating_history": [
-        {
-          "kvk": 10,
-          "final_rating": 49.0,
-          "prep_effective": 56.9,
-          "battle_effective": 41.1
-        },
-        {
-          "kvk": 11,
-          "final_rating": 58.7,
-          "prep_effective": 61.8,
-          "battle_effective": 54.7
-        }
-      ]
-    },
-    {
       "kingdom": 1236,
-      "rank": 657,
+      "rank": 656,
       "final_rating": 58.7,
       "prep": {
         "base_elo": 41.9,
@@ -60669,6 +60618,57 @@
           "final_rating": 58.7,
           "prep_effective": 54.7,
           "battle_effective": 61.8
+        }
+      ]
+    },
+    {
+      "kingdom": 1250,
+      "rank": 657,
+      "final_rating": 58.7,
+      "prep": {
+        "base_elo": 41.9,
+        "form": 10.0,
+        "streak_factor": 5.9,
+        "effective_rating": 61.8,
+        "current_streak": 2,
+        "results": [
+          "W",
+          "W"
+        ]
+      },
+      "battle": {
+        "base_elo": 41.9,
+        "form": 5.0,
+        "streak_factor": 3.8,
+        "effective_rating": 54.7,
+        "current_streak": 1,
+        "results": [
+          "L",
+          "W"
+        ]
+      },
+      "experience": 4.0,
+      "total_kvks": 2,
+      "domination_modifier": 0.5,
+      "invasion_modifier": 0.0,
+      "dominations_last_5": 1,
+      "invasions_last_5": 0,
+      "match_history": [
+        "Preparation",
+        "Win"
+      ],
+      "rating_history": [
+        {
+          "kvk": 10,
+          "final_rating": 49.0,
+          "prep_effective": 56.9,
+          "battle_effective": 41.1
+        },
+        {
+          "kvk": 11,
+          "final_rating": 58.7,
+          "prep_effective": 61.8,
+          "battle_effective": 54.7
         }
       ]
     },
@@ -66364,7 +66364,7 @@
       ]
     },
     {
-      "kingdom": 1365,
+      "kingdom": 1358,
       "rank": 728,
       "final_rating": 57.4,
       "prep": {
@@ -66448,7 +66448,7 @@
       ]
     },
     {
-      "kingdom": 1393,
+      "kingdom": 1339,
       "rank": 730,
       "final_rating": 57.4,
       "prep": {
@@ -66490,7 +66490,7 @@
       ]
     },
     {
-      "kingdom": 1359,
+      "kingdom": 1394,
       "rank": 731,
       "final_rating": 57.4,
       "prep": {
@@ -66532,7 +66532,7 @@
       ]
     },
     {
-      "kingdom": 1350,
+      "kingdom": 1392,
       "rank": 732,
       "final_rating": 57.4,
       "prep": {
@@ -66574,7 +66574,7 @@
       ]
     },
     {
-      "kingdom": 1312,
+      "kingdom": 1374,
       "rank": 733,
       "final_rating": 57.4,
       "prep": {
@@ -66616,7 +66616,7 @@
       ]
     },
     {
-      "kingdom": 1368,
+      "kingdom": 1365,
       "rank": 734,
       "final_rating": 57.4,
       "prep": {
@@ -66658,7 +66658,7 @@
       ]
     },
     {
-      "kingdom": 1348,
+      "kingdom": 1335,
       "rank": 735,
       "final_rating": 57.4,
       "prep": {
@@ -66700,7 +66700,7 @@
       ]
     },
     {
-      "kingdom": 1358,
+      "kingdom": 1363,
       "rank": 736,
       "final_rating": 57.4,
       "prep": {
@@ -66742,7 +66742,7 @@
       ]
     },
     {
-      "kingdom": 1345,
+      "kingdom": 1336,
       "rank": 737,
       "final_rating": 57.4,
       "prep": {
@@ -66784,7 +66784,7 @@
       ]
     },
     {
-      "kingdom": 1319,
+      "kingdom": 1306,
       "rank": 738,
       "final_rating": 57.4,
       "prep": {
@@ -66826,7 +66826,7 @@
       ]
     },
     {
-      "kingdom": 1335,
+      "kingdom": 1314,
       "rank": 739,
       "final_rating": 57.4,
       "prep": {
@@ -66868,7 +66868,7 @@
       ]
     },
     {
-      "kingdom": 1321,
+      "kingdom": 1345,
       "rank": 740,
       "final_rating": 57.4,
       "prep": {
@@ -66910,7 +66910,7 @@
       ]
     },
     {
-      "kingdom": 1374,
+      "kingdom": 1364,
       "rank": 741,
       "final_rating": 57.4,
       "prep": {
@@ -66952,7 +66952,7 @@
       ]
     },
     {
-      "kingdom": 1329,
+      "kingdom": 1348,
       "rank": 742,
       "final_rating": 57.4,
       "prep": {
@@ -66994,7 +66994,7 @@
       ]
     },
     {
-      "kingdom": 1343,
+      "kingdom": 1393,
       "rank": 743,
       "final_rating": 57.4,
       "prep": {
@@ -67036,7 +67036,7 @@
       ]
     },
     {
-      "kingdom": 1389,
+      "kingdom": 1308,
       "rank": 744,
       "final_rating": 57.4,
       "prep": {
@@ -67078,7 +67078,7 @@
       ]
     },
     {
-      "kingdom": 1353,
+      "kingdom": 1368,
       "rank": 745,
       "final_rating": 57.4,
       "prep": {
@@ -67120,7 +67120,7 @@
       ]
     },
     {
-      "kingdom": 1339,
+      "kingdom": 1402,
       "rank": 746,
       "final_rating": 57.4,
       "prep": {
@@ -67162,7 +67162,7 @@
       ]
     },
     {
-      "kingdom": 1402,
+      "kingdom": 1312,
       "rank": 747,
       "final_rating": 57.4,
       "prep": {
@@ -67204,7 +67204,7 @@
       ]
     },
     {
-      "kingdom": 1336,
+      "kingdom": 1343,
       "rank": 748,
       "final_rating": 57.4,
       "prep": {
@@ -67246,7 +67246,7 @@
       ]
     },
     {
-      "kingdom": 1394,
+      "kingdom": 1359,
       "rank": 749,
       "final_rating": 57.4,
       "prep": {
@@ -67288,7 +67288,7 @@
       ]
     },
     {
-      "kingdom": 1306,
+      "kingdom": 1357,
       "rank": 750,
       "final_rating": 57.4,
       "prep": {
@@ -67330,7 +67330,7 @@
       ]
     },
     {
-      "kingdom": 1314,
+      "kingdom": 1353,
       "rank": 751,
       "final_rating": 57.4,
       "prep": {
@@ -67372,7 +67372,7 @@
       ]
     },
     {
-      "kingdom": 1386,
+      "kingdom": 1362,
       "rank": 752,
       "final_rating": 57.4,
       "prep": {
@@ -67414,7 +67414,7 @@
       ]
     },
     {
-      "kingdom": 1362,
+      "kingdom": 1389,
       "rank": 753,
       "final_rating": 57.4,
       "prep": {
@@ -67456,7 +67456,7 @@
       ]
     },
     {
-      "kingdom": 1364,
+      "kingdom": 1329,
       "rank": 754,
       "final_rating": 57.4,
       "prep": {
@@ -67498,7 +67498,7 @@
       ]
     },
     {
-      "kingdom": 1308,
+      "kingdom": 1319,
       "rank": 755,
       "final_rating": 57.4,
       "prep": {
@@ -67540,7 +67540,7 @@
       ]
     },
     {
-      "kingdom": 1357,
+      "kingdom": 1350,
       "rank": 756,
       "final_rating": 57.4,
       "prep": {
@@ -67582,7 +67582,7 @@
       ]
     },
     {
-      "kingdom": 1363,
+      "kingdom": 1386,
       "rank": 757,
       "final_rating": 57.4,
       "prep": {
@@ -67624,7 +67624,7 @@
       ]
     },
     {
-      "kingdom": 1392,
+      "kingdom": 1305,
       "rank": 758,
       "final_rating": 57.4,
       "prep": {
@@ -67666,7 +67666,7 @@
       ]
     },
     {
-      "kingdom": 1305,
+      "kingdom": 1321,
       "rank": 759,
       "final_rating": 57.4,
       "prep": {
@@ -69247,7 +69247,7 @@
       ]
     },
     {
-      "kingdom": 1285,
+      "kingdom": 1240,
       "rank": 778,
       "final_rating": 57.1,
       "prep": {
@@ -69298,8 +69298,59 @@
       ]
     },
     {
-      "kingdom": 1215,
+      "kingdom": 1285,
       "rank": 779,
+      "final_rating": 57.1,
+      "prep": {
+        "base_elo": 41.8,
+        "form": 10.0,
+        "streak_factor": 5.9,
+        "effective_rating": 61.8,
+        "current_streak": 2,
+        "results": [
+          "W",
+          "W"
+        ]
+      },
+      "battle": {
+        "base_elo": 39.3,
+        "form": 5.0,
+        "streak_factor": 3.0,
+        "effective_rating": 51.3,
+        "current_streak": 0,
+        "results": [
+          "W",
+          "L"
+        ]
+      },
+      "experience": 4.0,
+      "total_kvks": 2,
+      "domination_modifier": 0.5,
+      "invasion_modifier": 0.0,
+      "dominations_last_5": 1,
+      "invasions_last_5": 0,
+      "match_history": [
+        "Win",
+        "Preparation"
+      ],
+      "rating_history": [
+        {
+          "kvk": 10,
+          "final_rating": 57.4,
+          "prep_effective": 56.9,
+          "battle_effective": 56.9
+        },
+        {
+          "kvk": 11,
+          "final_rating": 57.1,
+          "prep_effective": 61.8,
+          "battle_effective": 51.3
+        }
+      ]
+    },
+    {
+      "kingdom": 1215,
+      "rank": 780,
       "final_rating": 57.1,
       "prep": {
         "base_elo": 39.3,
@@ -69349,72 +69400,10 @@
       ]
     },
     {
-      "kingdom": 1240,
-      "rank": 780,
-      "final_rating": 57.1,
-      "prep": {
-        "base_elo": 41.8,
-        "form": 10.0,
-        "streak_factor": 5.9,
-        "effective_rating": 61.8,
-        "current_streak": 2,
-        "results": [
-          "W",
-          "W"
-        ]
-      },
-      "battle": {
-        "base_elo": 39.3,
-        "form": 5.0,
-        "streak_factor": 3.0,
-        "effective_rating": 51.3,
-        "current_streak": 0,
-        "results": [
-          "W",
-          "L"
-        ]
-      },
-      "experience": 4.0,
-      "total_kvks": 2,
-      "domination_modifier": 0.5,
-      "invasion_modifier": 0.0,
-      "dominations_last_5": 1,
-      "invasions_last_5": 0,
-      "match_history": [
-        "Win",
-        "Preparation"
-      ],
-      "rating_history": [
-        {
-          "kvk": 10,
-          "final_rating": 57.4,
-          "prep_effective": 56.9,
-          "battle_effective": 56.9
-        },
-        {
-          "kvk": 11,
-          "final_rating": 57.1,
-          "prep_effective": 61.8,
-          "battle_effective": 51.3
-        }
-      ]
-    },
-    {
-      "kingdom": 1262,
+      "kingdom": 1241,
       "rank": 781,
       "final_rating": 57.1,
       "prep": {
-        "base_elo": 41.8,
-        "form": 10.0,
-        "streak_factor": 5.9,
-        "effective_rating": 61.8,
-        "current_streak": 2,
-        "results": [
-          "W",
-          "W"
-        ]
-      },
-      "battle": {
         "base_elo": 39.3,
         "form": 5.0,
         "streak_factor": 3.0,
@@ -69425,6 +69414,17 @@
           "L"
         ]
       },
+      "battle": {
+        "base_elo": 41.8,
+        "form": 10.0,
+        "streak_factor": 5.9,
+        "effective_rating": 61.8,
+        "current_streak": 2,
+        "results": [
+          "W",
+          "W"
+        ]
+      },
       "experience": 4.0,
       "total_kvks": 2,
       "domination_modifier": 0.5,
@@ -69433,7 +69433,7 @@
       "invasions_last_5": 0,
       "match_history": [
         "Win",
-        "Preparation"
+        "Battle"
       ],
       "rating_history": [
         {
@@ -69445,8 +69445,8 @@
         {
           "kvk": 11,
           "final_rating": 57.1,
-          "prep_effective": 61.8,
-          "battle_effective": 51.3
+          "prep_effective": 51.3,
+          "battle_effective": 61.8
         }
       ]
     },
@@ -69502,21 +69502,10 @@
       ]
     },
     {
-      "kingdom": 1241,
+      "kingdom": 1262,
       "rank": 783,
       "final_rating": 57.1,
       "prep": {
-        "base_elo": 39.3,
-        "form": 5.0,
-        "streak_factor": 3.0,
-        "effective_rating": 51.3,
-        "current_streak": 0,
-        "results": [
-          "W",
-          "L"
-        ]
-      },
-      "battle": {
         "base_elo": 41.8,
         "form": 10.0,
         "streak_factor": 5.9,
@@ -69527,6 +69516,17 @@
           "W"
         ]
       },
+      "battle": {
+        "base_elo": 39.3,
+        "form": 5.0,
+        "streak_factor": 3.0,
+        "effective_rating": 51.3,
+        "current_streak": 0,
+        "results": [
+          "W",
+          "L"
+        ]
+      },
       "experience": 4.0,
       "total_kvks": 2,
       "domination_modifier": 0.5,
@@ -69535,7 +69535,7 @@
       "invasions_last_5": 0,
       "match_history": [
         "Win",
-        "Battle"
+        "Preparation"
       ],
       "rating_history": [
         {
@@ -69547,8 +69547,8 @@
         {
           "kvk": 11,
           "final_rating": 57.1,
-          "prep_effective": 51.3,
-          "battle_effective": 61.8
+          "prep_effective": 61.8,
+          "battle_effective": 51.3
         }
       ]
     },
@@ -69724,8 +69724,59 @@
       ]
     },
     {
-      "kingdom": 1259,
+      "kingdom": 1284,
       "rank": 787,
+      "final_rating": 57.0,
+      "prep": {
+        "base_elo": 41.8,
+        "form": 10.0,
+        "streak_factor": 5.9,
+        "effective_rating": 61.8,
+        "current_streak": 2,
+        "results": [
+          "W",
+          "W"
+        ]
+      },
+      "battle": {
+        "base_elo": 39.3,
+        "form": 5.0,
+        "streak_factor": 3.0,
+        "effective_rating": 51.3,
+        "current_streak": 0,
+        "results": [
+          "W",
+          "L"
+        ]
+      },
+      "experience": 4.0,
+      "total_kvks": 2,
+      "domination_modifier": 0.5,
+      "invasion_modifier": 0.0,
+      "dominations_last_5": 1,
+      "invasions_last_5": 0,
+      "match_history": [
+        "Win",
+        "Preparation"
+      ],
+      "rating_history": [
+        {
+          "kvk": 10,
+          "final_rating": 57.4,
+          "prep_effective": 56.9,
+          "battle_effective": 56.9
+        },
+        {
+          "kvk": 11,
+          "final_rating": 57.0,
+          "prep_effective": 61.8,
+          "battle_effective": 51.3
+        }
+      ]
+    },
+    {
+      "kingdom": 1259,
+      "rank": 788,
       "final_rating": 57.0,
       "prep": {
         "base_elo": 39.3,
@@ -69776,57 +69827,6 @@
     },
     {
       "kingdom": 1207,
-      "rank": 788,
-      "final_rating": 57.0,
-      "prep": {
-        "base_elo": 41.8,
-        "form": 10.0,
-        "streak_factor": 5.9,
-        "effective_rating": 61.8,
-        "current_streak": 2,
-        "results": [
-          "W",
-          "W"
-        ]
-      },
-      "battle": {
-        "base_elo": 39.3,
-        "form": 5.0,
-        "streak_factor": 3.0,
-        "effective_rating": 51.3,
-        "current_streak": 0,
-        "results": [
-          "W",
-          "L"
-        ]
-      },
-      "experience": 4.0,
-      "total_kvks": 2,
-      "domination_modifier": 0.5,
-      "invasion_modifier": 0.0,
-      "dominations_last_5": 1,
-      "invasions_last_5": 0,
-      "match_history": [
-        "Win",
-        "Preparation"
-      ],
-      "rating_history": [
-        {
-          "kvk": 10,
-          "final_rating": 57.4,
-          "prep_effective": 56.9,
-          "battle_effective": 56.9
-        },
-        {
-          "kvk": 11,
-          "final_rating": 57.0,
-          "prep_effective": 61.8,
-          "battle_effective": 51.3
-        }
-      ]
-    },
-    {
-      "kingdom": 1209,
       "rank": 789,
       "final_rating": 57.0,
       "prep": {
@@ -69877,7 +69877,7 @@
       ]
     },
     {
-      "kingdom": 1222,
+      "kingdom": 1277,
       "rank": 790,
       "final_rating": 57.0,
       "prep": {
@@ -69928,7 +69928,7 @@
       ]
     },
     {
-      "kingdom": 1284,
+      "kingdom": 1222,
       "rank": 791,
       "final_rating": 57.0,
       "prep": {
@@ -70081,7 +70081,7 @@
       ]
     },
     {
-      "kingdom": 1277,
+      "kingdom": 1209,
       "rank": 794,
       "final_rating": 57.0,
       "prep": {
@@ -78526,8 +78526,59 @@
       ]
     },
     {
-      "kingdom": 1292,
+      "kingdom": 1205,
       "rank": 897,
+      "final_rating": 54.2,
+      "prep": {
+        "base_elo": 42.0,
+        "form": 5.0,
+        "streak_factor": 3.8,
+        "effective_rating": 54.8,
+        "current_streak": 1,
+        "results": [
+          "L",
+          "W"
+        ]
+      },
+      "battle": {
+        "base_elo": 41.9,
+        "form": 5.0,
+        "streak_factor": 3.8,
+        "effective_rating": 54.7,
+        "current_streak": 1,
+        "results": [
+          "L",
+          "W"
+        ]
+      },
+      "experience": 4.0,
+      "total_kvks": 2,
+      "domination_modifier": 0.5,
+      "invasion_modifier": -1.0,
+      "dominations_last_5": 1,
+      "invasions_last_5": 1,
+      "match_history": [
+        "Loss",
+        "Win"
+      ],
+      "rating_history": [
+        {
+          "kvk": 10,
+          "final_rating": 40.1,
+          "prep_effective": 41.1,
+          "battle_effective": 41.1
+        },
+        {
+          "kvk": 11,
+          "final_rating": 54.2,
+          "prep_effective": 54.8,
+          "battle_effective": 54.7
+        }
+      ]
+    },
+    {
+      "kingdom": 1258,
+      "rank": 898,
       "final_rating": 54.2,
       "prep": {
         "base_elo": 41.9,
@@ -78578,57 +78629,6 @@
     },
     {
       "kingdom": 1267,
-      "rank": 898,
-      "final_rating": 54.2,
-      "prep": {
-        "base_elo": 42.0,
-        "form": 5.0,
-        "streak_factor": 3.8,
-        "effective_rating": 54.8,
-        "current_streak": 1,
-        "results": [
-          "L",
-          "W"
-        ]
-      },
-      "battle": {
-        "base_elo": 41.9,
-        "form": 5.0,
-        "streak_factor": 3.8,
-        "effective_rating": 54.7,
-        "current_streak": 1,
-        "results": [
-          "L",
-          "W"
-        ]
-      },
-      "experience": 4.0,
-      "total_kvks": 2,
-      "domination_modifier": 0.5,
-      "invasion_modifier": -1.0,
-      "dominations_last_5": 1,
-      "invasions_last_5": 1,
-      "match_history": [
-        "Loss",
-        "Win"
-      ],
-      "rating_history": [
-        {
-          "kvk": 10,
-          "final_rating": 40.1,
-          "prep_effective": 41.1,
-          "battle_effective": 41.1
-        },
-        {
-          "kvk": 11,
-          "final_rating": 54.2,
-          "prep_effective": 54.8,
-          "battle_effective": 54.7
-        }
-      ]
-    },
-    {
-      "kingdom": 1205,
       "rank": 899,
       "final_rating": 54.2,
       "prep": {
@@ -78730,59 +78730,8 @@
       ]
     },
     {
-      "kingdom": 1258,
-      "rank": 901,
-      "final_rating": 54.2,
-      "prep": {
-        "base_elo": 41.9,
-        "form": 5.0,
-        "streak_factor": 3.8,
-        "effective_rating": 54.7,
-        "current_streak": 1,
-        "results": [
-          "L",
-          "W"
-        ]
-      },
-      "battle": {
-        "base_elo": 42.0,
-        "form": 5.0,
-        "streak_factor": 3.8,
-        "effective_rating": 54.8,
-        "current_streak": 1,
-        "results": [
-          "L",
-          "W"
-        ]
-      },
-      "experience": 4.0,
-      "total_kvks": 2,
-      "domination_modifier": 0.5,
-      "invasion_modifier": -1.0,
-      "dominations_last_5": 1,
-      "invasions_last_5": 1,
-      "match_history": [
-        "Loss",
-        "Win"
-      ],
-      "rating_history": [
-        {
-          "kvk": 10,
-          "final_rating": 40.1,
-          "prep_effective": 41.1,
-          "battle_effective": 41.1
-        },
-        {
-          "kvk": 11,
-          "final_rating": 54.2,
-          "prep_effective": 54.7,
-          "battle_effective": 54.8
-        }
-      ]
-    },
-    {
       "kingdom": 1293,
-      "rank": 902,
+      "rank": 901,
       "final_rating": 54.2,
       "prep": {
         "base_elo": 42.0,
@@ -78828,6 +78777,57 @@
           "final_rating": 54.2,
           "prep_effective": 54.8,
           "battle_effective": 54.7
+        }
+      ]
+    },
+    {
+      "kingdom": 1292,
+      "rank": 902,
+      "final_rating": 54.2,
+      "prep": {
+        "base_elo": 41.9,
+        "form": 5.0,
+        "streak_factor": 3.8,
+        "effective_rating": 54.7,
+        "current_streak": 1,
+        "results": [
+          "L",
+          "W"
+        ]
+      },
+      "battle": {
+        "base_elo": 42.0,
+        "form": 5.0,
+        "streak_factor": 3.8,
+        "effective_rating": 54.8,
+        "current_streak": 1,
+        "results": [
+          "L",
+          "W"
+        ]
+      },
+      "experience": 4.0,
+      "total_kvks": 2,
+      "domination_modifier": 0.5,
+      "invasion_modifier": -1.0,
+      "dominations_last_5": 1,
+      "invasions_last_5": 1,
+      "match_history": [
+        "Loss",
+        "Win"
+      ],
+      "rating_history": [
+        {
+          "kvk": 10,
+          "final_rating": 40.1,
+          "prep_effective": 41.1,
+          "battle_effective": 41.1
+        },
+        {
+          "kvk": 11,
+          "final_rating": 54.2,
+          "prep_effective": 54.7,
+          "battle_effective": 54.8
         }
       ]
     },
@@ -79060,7 +79060,7 @@
       ]
     },
     {
-      "kingdom": 1268,
+      "kingdom": 1201,
       "rank": 905,
       "final_rating": 54.2,
       "prep": {
@@ -79111,7 +79111,7 @@
       ]
     },
     {
-      "kingdom": 1239,
+      "kingdom": 1302,
       "rank": 906,
       "final_rating": 54.2,
       "prep": {
@@ -79162,7 +79162,7 @@
       ]
     },
     {
-      "kingdom": 1302,
+      "kingdom": 1239,
       "rank": 907,
       "final_rating": 54.2,
       "prep": {
@@ -79213,7 +79213,7 @@
       ]
     },
     {
-      "kingdom": 1201,
+      "kingdom": 1268,
       "rank": 908,
       "final_rating": 54.2,
       "prep": {
@@ -83353,21 +83353,10 @@
       ]
     },
     {
-      "kingdom": 1251,
+      "kingdom": 1243,
       "rank": 958,
       "final_rating": 53.0,
       "prep": {
-        "base_elo": 39.3,
-        "form": 5.0,
-        "streak_factor": 3.0,
-        "effective_rating": 51.3,
-        "current_streak": 0,
-        "results": [
-          "W",
-          "L"
-        ]
-      },
-      "battle": {
         "base_elo": 41.9,
         "form": 5.0,
         "streak_factor": 3.8,
@@ -83378,6 +83367,17 @@
           "W"
         ]
       },
+      "battle": {
+        "base_elo": 39.3,
+        "form": 5.0,
+        "streak_factor": 3.0,
+        "effective_rating": 51.3,
+        "current_streak": 0,
+        "results": [
+          "W",
+          "L"
+        ]
+      },
       "experience": 4.0,
       "total_kvks": 2,
       "domination_modifier": 0.0,
@@ -83385,21 +83385,21 @@
       "dominations_last_5": 0,
       "invasions_last_5": 0,
       "match_history": [
-        "Preparation",
-        "Battle"
+        "Battle",
+        "Preparation"
       ],
       "rating_history": [
         {
           "kvk": 10,
           "final_rating": 49.0,
-          "prep_effective": 56.9,
-          "battle_effective": 41.1
+          "prep_effective": 41.1,
+          "battle_effective": 56.9
         },
         {
           "kvk": 11,
           "final_rating": 53.0,
-          "prep_effective": 51.3,
-          "battle_effective": 54.7
+          "prep_effective": 54.7,
+          "battle_effective": 51.3
         }
       ]
     },
@@ -83455,7 +83455,7 @@
       ]
     },
     {
-      "kingdom": 1243,
+      "kingdom": 1233,
       "rank": 960,
       "final_rating": 53.0,
       "prep": {
@@ -83506,21 +83506,10 @@
       ]
     },
     {
-      "kingdom": 1233,
+      "kingdom": 1251,
       "rank": 961,
       "final_rating": 53.0,
       "prep": {
-        "base_elo": 41.9,
-        "form": 5.0,
-        "streak_factor": 3.8,
-        "effective_rating": 54.7,
-        "current_streak": 1,
-        "results": [
-          "L",
-          "W"
-        ]
-      },
-      "battle": {
         "base_elo": 39.3,
         "form": 5.0,
         "streak_factor": 3.0,
@@ -83531,6 +83520,17 @@
           "L"
         ]
       },
+      "battle": {
+        "base_elo": 41.9,
+        "form": 5.0,
+        "streak_factor": 3.8,
+        "effective_rating": 54.7,
+        "current_streak": 1,
+        "results": [
+          "L",
+          "W"
+        ]
+      },
       "experience": 4.0,
       "total_kvks": 2,
       "domination_modifier": 0.0,
@@ -83538,21 +83538,21 @@
       "dominations_last_5": 0,
       "invasions_last_5": 0,
       "match_history": [
-        "Battle",
-        "Preparation"
+        "Preparation",
+        "Battle"
       ],
       "rating_history": [
         {
           "kvk": 10,
           "final_rating": 49.0,
-          "prep_effective": 41.1,
-          "battle_effective": 56.9
+          "prep_effective": 56.9,
+          "battle_effective": 41.1
         },
         {
           "kvk": 11,
           "final_rating": 53.0,
-          "prep_effective": 54.7,
-          "battle_effective": 51.3
+          "prep_effective": 51.3,
+          "battle_effective": 54.7
         }
       ]
     },
@@ -87106,7 +87106,7 @@
       ]
     },
     {
-      "kingdom": 1235,
+      "kingdom": 1265,
       "rank": 1006,
       "final_rating": 52.0,
       "prep": {
@@ -87157,7 +87157,7 @@
       ]
     },
     {
-      "kingdom": 1234,
+      "kingdom": 1213,
       "rank": 1007,
       "final_rating": 52.0,
       "prep": {
@@ -87208,59 +87208,8 @@
       ]
     },
     {
-      "kingdom": 1213,
+      "kingdom": 1235,
       "rank": 1008,
-      "final_rating": 52.0,
-      "prep": {
-        "base_elo": 41.9,
-        "form": 10.0,
-        "streak_factor": 5.9,
-        "effective_rating": 61.8,
-        "current_streak": 2,
-        "results": [
-          "W",
-          "W"
-        ]
-      },
-      "battle": {
-        "base_elo": 38.1,
-        "form": 0.0,
-        "streak_factor": 0.0,
-        "effective_rating": 42.1,
-        "current_streak": 0,
-        "results": [
-          "L",
-          "L"
-        ]
-      },
-      "experience": 4.0,
-      "total_kvks": 2,
-      "domination_modifier": 0.0,
-      "invasion_modifier": 0.0,
-      "dominations_last_5": 0,
-      "invasions_last_5": 0,
-      "match_history": [
-        "Preparation",
-        "Preparation"
-      ],
-      "rating_history": [
-        {
-          "kvk": 10,
-          "final_rating": 49.0,
-          "prep_effective": 56.9,
-          "battle_effective": 41.1
-        },
-        {
-          "kvk": 11,
-          "final_rating": 52.0,
-          "prep_effective": 61.8,
-          "battle_effective": 42.1
-        }
-      ]
-    },
-    {
-      "kingdom": 1265,
-      "rank": 1009,
       "final_rating": 52.0,
       "prep": {
         "base_elo": 38.1,
@@ -87306,6 +87255,57 @@
           "final_rating": 52.0,
           "prep_effective": 42.1,
           "battle_effective": 61.8
+        }
+      ]
+    },
+    {
+      "kingdom": 1234,
+      "rank": 1009,
+      "final_rating": 52.0,
+      "prep": {
+        "base_elo": 41.9,
+        "form": 10.0,
+        "streak_factor": 5.9,
+        "effective_rating": 61.8,
+        "current_streak": 2,
+        "results": [
+          "W",
+          "W"
+        ]
+      },
+      "battle": {
+        "base_elo": 38.1,
+        "form": 0.0,
+        "streak_factor": 0.0,
+        "effective_rating": 42.1,
+        "current_streak": 0,
+        "results": [
+          "L",
+          "L"
+        ]
+      },
+      "experience": 4.0,
+      "total_kvks": 2,
+      "domination_modifier": 0.0,
+      "invasion_modifier": 0.0,
+      "dominations_last_5": 0,
+      "invasions_last_5": 0,
+      "match_history": [
+        "Preparation",
+        "Preparation"
+      ],
+      "rating_history": [
+        {
+          "kvk": 10,
+          "final_rating": 49.0,
+          "prep_effective": 56.9,
+          "battle_effective": 41.1
+        },
+        {
+          "kvk": 11,
+          "final_rating": 52.0,
+          "prep_effective": 61.8,
+          "battle_effective": 42.1
         }
       ]
     },
@@ -91762,7 +91762,7 @@
       ]
     },
     {
-      "kingdom": 1199,
+      "kingdom": 1204,
       "rank": 1062,
       "final_rating": 50.8,
       "prep": {
@@ -91813,7 +91813,7 @@
       ]
     },
     {
-      "kingdom": 1204,
+      "kingdom": 1199,
       "rank": 1063,
       "final_rating": 50.8,
       "prep": {
@@ -92089,7 +92089,7 @@
       ]
     },
     {
-      "kingdom": 1237,
+      "kingdom": 1226,
       "rank": 1067,
       "final_rating": 50.8,
       "prep": {
@@ -92140,7 +92140,7 @@
       ]
     },
     {
-      "kingdom": 1226,
+      "kingdom": 1237,
       "rank": 1068,
       "final_rating": 50.8,
       "prep": {
@@ -96037,7 +96037,7 @@
       ]
     },
     {
-      "kingdom": 1367,
+      "kingdom": 1371,
       "rank": 1116,
       "final_rating": 49.0,
       "prep": {
@@ -96079,20 +96079,10 @@
       ]
     },
     {
-      "kingdom": 1316,
+      "kingdom": 1356,
       "rank": 1117,
       "final_rating": 49.0,
       "prep": {
-        "base_elo": 39.1,
-        "form": 0.0,
-        "streak_factor": 0.0,
-        "effective_rating": 41.1,
-        "current_streak": 0,
-        "results": [
-          "L"
-        ]
-      },
-      "battle": {
         "base_elo": 41.2,
         "form": 10.0,
         "streak_factor": 3.8,
@@ -96102,6 +96092,16 @@
           "W"
         ]
       },
+      "battle": {
+        "base_elo": 39.1,
+        "form": 0.0,
+        "streak_factor": 0.0,
+        "effective_rating": 41.1,
+        "current_streak": 0,
+        "results": [
+          "L"
+        ]
+      },
       "experience": 2.0,
       "total_kvks": 1,
       "domination_modifier": 0.0,
@@ -96109,19 +96109,19 @@
       "dominations_last_5": 0,
       "invasions_last_5": 0,
       "match_history": [
-        "Battle"
+        "Preparation"
       ],
       "rating_history": [
         {
           "kvk": 11,
           "final_rating": 49.0,
-          "prep_effective": 41.1,
-          "battle_effective": 56.9
+          "prep_effective": 56.9,
+          "battle_effective": 41.1
         }
       ]
     },
     {
-      "kingdom": 1360,
+      "kingdom": 1375,
       "rank": 1118,
       "final_rating": 49.0,
       "prep": {
@@ -96163,7 +96163,7 @@
       ]
     },
     {
-      "kingdom": 1372,
+      "kingdom": 1373,
       "rank": 1119,
       "final_rating": 49.0,
       "prep": {
@@ -96205,7 +96205,7 @@
       ]
     },
     {
-      "kingdom": 1390,
+      "kingdom": 1396,
       "rank": 1120,
       "final_rating": 49.0,
       "prep": {
@@ -96247,7 +96247,7 @@
       ]
     },
     {
-      "kingdom": 1370,
+      "kingdom": 1378,
       "rank": 1121,
       "final_rating": 49.0,
       "prep": {
@@ -96289,20 +96289,10 @@
       ]
     },
     {
-      "kingdom": 1313,
+      "kingdom": 1310,
       "rank": 1122,
       "final_rating": 49.0,
       "prep": {
-        "base_elo": 41.2,
-        "form": 10.0,
-        "streak_factor": 3.8,
-        "effective_rating": 56.9,
-        "current_streak": 1,
-        "results": [
-          "W"
-        ]
-      },
-      "battle": {
         "base_elo": 39.1,
         "form": 0.0,
         "streak_factor": 0.0,
@@ -96312,6 +96302,16 @@
           "L"
         ]
       },
+      "battle": {
+        "base_elo": 41.2,
+        "form": 10.0,
+        "streak_factor": 3.8,
+        "effective_rating": 56.9,
+        "current_streak": 1,
+        "results": [
+          "W"
+        ]
+      },
       "experience": 2.0,
       "total_kvks": 1,
       "domination_modifier": 0.0,
@@ -96319,19 +96319,19 @@
       "dominations_last_5": 0,
       "invasions_last_5": 0,
       "match_history": [
-        "Preparation"
+        "Battle"
       ],
       "rating_history": [
         {
           "kvk": 11,
           "final_rating": 49.0,
-          "prep_effective": 56.9,
-          "battle_effective": 41.1
+          "prep_effective": 41.1,
+          "battle_effective": 56.9
         }
       ]
     },
     {
-      "kingdom": 1391,
+      "kingdom": 1318,
       "rank": 1123,
       "final_rating": 49.0,
       "prep": {
@@ -96373,7 +96373,7 @@
       ]
     },
     {
-      "kingdom": 1338,
+      "kingdom": 1401,
       "rank": 1124,
       "final_rating": 49.0,
       "prep": {
@@ -96415,176 +96415,8 @@
       ]
     },
     {
-      "kingdom": 1385,
+      "kingdom": 1297,
       "rank": 1125,
-      "final_rating": 49.0,
-      "prep": {
-        "base_elo": 39.1,
-        "form": 0.0,
-        "streak_factor": 0.0,
-        "effective_rating": 41.1,
-        "current_streak": 0,
-        "results": [
-          "L"
-        ]
-      },
-      "battle": {
-        "base_elo": 41.2,
-        "form": 10.0,
-        "streak_factor": 3.8,
-        "effective_rating": 56.9,
-        "current_streak": 1,
-        "results": [
-          "W"
-        ]
-      },
-      "experience": 2.0,
-      "total_kvks": 1,
-      "domination_modifier": 0.0,
-      "invasion_modifier": 0.0,
-      "dominations_last_5": 0,
-      "invasions_last_5": 0,
-      "match_history": [
-        "Battle"
-      ],
-      "rating_history": [
-        {
-          "kvk": 11,
-          "final_rating": 49.0,
-          "prep_effective": 41.1,
-          "battle_effective": 56.9
-        }
-      ]
-    },
-    {
-      "kingdom": 1373,
-      "rank": 1126,
-      "final_rating": 49.0,
-      "prep": {
-        "base_elo": 41.2,
-        "form": 10.0,
-        "streak_factor": 3.8,
-        "effective_rating": 56.9,
-        "current_streak": 1,
-        "results": [
-          "W"
-        ]
-      },
-      "battle": {
-        "base_elo": 39.1,
-        "form": 0.0,
-        "streak_factor": 0.0,
-        "effective_rating": 41.1,
-        "current_streak": 0,
-        "results": [
-          "L"
-        ]
-      },
-      "experience": 2.0,
-      "total_kvks": 1,
-      "domination_modifier": 0.0,
-      "invasion_modifier": 0.0,
-      "dominations_last_5": 0,
-      "invasions_last_5": 0,
-      "match_history": [
-        "Preparation"
-      ],
-      "rating_history": [
-        {
-          "kvk": 11,
-          "final_rating": 49.0,
-          "prep_effective": 56.9,
-          "battle_effective": 41.1
-        }
-      ]
-    },
-    {
-      "kingdom": 1382,
-      "rank": 1127,
-      "final_rating": 49.0,
-      "prep": {
-        "base_elo": 41.2,
-        "form": 10.0,
-        "streak_factor": 3.8,
-        "effective_rating": 56.9,
-        "current_streak": 1,
-        "results": [
-          "W"
-        ]
-      },
-      "battle": {
-        "base_elo": 39.1,
-        "form": 0.0,
-        "streak_factor": 0.0,
-        "effective_rating": 41.1,
-        "current_streak": 0,
-        "results": [
-          "L"
-        ]
-      },
-      "experience": 2.0,
-      "total_kvks": 1,
-      "domination_modifier": 0.0,
-      "invasion_modifier": 0.0,
-      "dominations_last_5": 0,
-      "invasions_last_5": 0,
-      "match_history": [
-        "Preparation"
-      ],
-      "rating_history": [
-        {
-          "kvk": 11,
-          "final_rating": 49.0,
-          "prep_effective": 56.9,
-          "battle_effective": 41.1
-        }
-      ]
-    },
-    {
-      "kingdom": 1318,
-      "rank": 1128,
-      "final_rating": 49.0,
-      "prep": {
-        "base_elo": 41.2,
-        "form": 10.0,
-        "streak_factor": 3.8,
-        "effective_rating": 56.9,
-        "current_streak": 1,
-        "results": [
-          "W"
-        ]
-      },
-      "battle": {
-        "base_elo": 39.1,
-        "form": 0.0,
-        "streak_factor": 0.0,
-        "effective_rating": 41.1,
-        "current_streak": 0,
-        "results": [
-          "L"
-        ]
-      },
-      "experience": 2.0,
-      "total_kvks": 1,
-      "domination_modifier": 0.0,
-      "invasion_modifier": 0.0,
-      "dominations_last_5": 0,
-      "invasions_last_5": 0,
-      "match_history": [
-        "Preparation"
-      ],
-      "rating_history": [
-        {
-          "kvk": 11,
-          "final_rating": 49.0,
-          "prep_effective": 56.9,
-          "battle_effective": 41.1
-        }
-      ]
-    },
-    {
-      "kingdom": 1356,
-      "rank": 1129,
       "final_rating": 49.0,
       "prep": {
         "base_elo": 41.2,
@@ -96626,7 +96458,7 @@
     },
     {
       "kingdom": 1334,
-      "rank": 1130,
+      "rank": 1126,
       "final_rating": 49.0,
       "prep": {
         "base_elo": 39.1,
@@ -96663,264 +96495,12 @@
           "final_rating": 49.0,
           "prep_effective": 41.1,
           "battle_effective": 56.9
-        }
-      ]
-    },
-    {
-      "kingdom": 1396,
-      "rank": 1131,
-      "final_rating": 49.0,
-      "prep": {
-        "base_elo": 41.2,
-        "form": 10.0,
-        "streak_factor": 3.8,
-        "effective_rating": 56.9,
-        "current_streak": 1,
-        "results": [
-          "W"
-        ]
-      },
-      "battle": {
-        "base_elo": 39.1,
-        "form": 0.0,
-        "streak_factor": 0.0,
-        "effective_rating": 41.1,
-        "current_streak": 0,
-        "results": [
-          "L"
-        ]
-      },
-      "experience": 2.0,
-      "total_kvks": 1,
-      "domination_modifier": 0.0,
-      "invasion_modifier": 0.0,
-      "dominations_last_5": 0,
-      "invasions_last_5": 0,
-      "match_history": [
-        "Preparation"
-      ],
-      "rating_history": [
-        {
-          "kvk": 11,
-          "final_rating": 49.0,
-          "prep_effective": 56.9,
-          "battle_effective": 41.1
         }
       ]
     },
     {
       "kingdom": 1337,
-      "rank": 1132,
-      "final_rating": 49.0,
-      "prep": {
-        "base_elo": 39.1,
-        "form": 0.0,
-        "streak_factor": 0.0,
-        "effective_rating": 41.1,
-        "current_streak": 0,
-        "results": [
-          "L"
-        ]
-      },
-      "battle": {
-        "base_elo": 41.2,
-        "form": 10.0,
-        "streak_factor": 3.8,
-        "effective_rating": 56.9,
-        "current_streak": 1,
-        "results": [
-          "W"
-        ]
-      },
-      "experience": 2.0,
-      "total_kvks": 1,
-      "domination_modifier": 0.0,
-      "invasion_modifier": 0.0,
-      "dominations_last_5": 0,
-      "invasions_last_5": 0,
-      "match_history": [
-        "Battle"
-      ],
-      "rating_history": [
-        {
-          "kvk": 11,
-          "final_rating": 49.0,
-          "prep_effective": 41.1,
-          "battle_effective": 56.9
-        }
-      ]
-    },
-    {
-      "kingdom": 1352,
-      "rank": 1133,
-      "final_rating": 49.0,
-      "prep": {
-        "base_elo": 41.2,
-        "form": 10.0,
-        "streak_factor": 3.8,
-        "effective_rating": 56.9,
-        "current_streak": 1,
-        "results": [
-          "W"
-        ]
-      },
-      "battle": {
-        "base_elo": 39.1,
-        "form": 0.0,
-        "streak_factor": 0.0,
-        "effective_rating": 41.1,
-        "current_streak": 0,
-        "results": [
-          "L"
-        ]
-      },
-      "experience": 2.0,
-      "total_kvks": 1,
-      "domination_modifier": 0.0,
-      "invasion_modifier": 0.0,
-      "dominations_last_5": 0,
-      "invasions_last_5": 0,
-      "match_history": [
-        "Preparation"
-      ],
-      "rating_history": [
-        {
-          "kvk": 11,
-          "final_rating": 49.0,
-          "prep_effective": 56.9,
-          "battle_effective": 41.1
-        }
-      ]
-    },
-    {
-      "kingdom": 1311,
-      "rank": 1134,
-      "final_rating": 49.0,
-      "prep": {
-        "base_elo": 39.1,
-        "form": 0.0,
-        "streak_factor": 0.0,
-        "effective_rating": 41.1,
-        "current_streak": 0,
-        "results": [
-          "L"
-        ]
-      },
-      "battle": {
-        "base_elo": 41.2,
-        "form": 10.0,
-        "streak_factor": 3.8,
-        "effective_rating": 56.9,
-        "current_streak": 1,
-        "results": [
-          "W"
-        ]
-      },
-      "experience": 2.0,
-      "total_kvks": 1,
-      "domination_modifier": 0.0,
-      "invasion_modifier": 0.0,
-      "dominations_last_5": 0,
-      "invasions_last_5": 0,
-      "match_history": [
-        "Battle"
-      ],
-      "rating_history": [
-        {
-          "kvk": 11,
-          "final_rating": 49.0,
-          "prep_effective": 41.1,
-          "battle_effective": 56.9
-        }
-      ]
-    },
-    {
-      "kingdom": 1297,
-      "rank": 1135,
-      "final_rating": 49.0,
-      "prep": {
-        "base_elo": 41.2,
-        "form": 10.0,
-        "streak_factor": 3.8,
-        "effective_rating": 56.9,
-        "current_streak": 1,
-        "results": [
-          "W"
-        ]
-      },
-      "battle": {
-        "base_elo": 39.1,
-        "form": 0.0,
-        "streak_factor": 0.0,
-        "effective_rating": 41.1,
-        "current_streak": 0,
-        "results": [
-          "L"
-        ]
-      },
-      "experience": 2.0,
-      "total_kvks": 1,
-      "domination_modifier": 0.0,
-      "invasion_modifier": 0.0,
-      "dominations_last_5": 0,
-      "invasions_last_5": 0,
-      "match_history": [
-        "Preparation"
-      ],
-      "rating_history": [
-        {
-          "kvk": 11,
-          "final_rating": 49.0,
-          "prep_effective": 56.9,
-          "battle_effective": 41.1
-        }
-      ]
-    },
-    {
-      "kingdom": 1307,
-      "rank": 1136,
-      "final_rating": 49.0,
-      "prep": {
-        "base_elo": 39.1,
-        "form": 0.0,
-        "streak_factor": 0.0,
-        "effective_rating": 41.1,
-        "current_streak": 0,
-        "results": [
-          "L"
-        ]
-      },
-      "battle": {
-        "base_elo": 41.2,
-        "form": 10.0,
-        "streak_factor": 3.8,
-        "effective_rating": 56.9,
-        "current_streak": 1,
-        "results": [
-          "W"
-        ]
-      },
-      "experience": 2.0,
-      "total_kvks": 1,
-      "domination_modifier": 0.0,
-      "invasion_modifier": 0.0,
-      "dominations_last_5": 0,
-      "invasions_last_5": 0,
-      "match_history": [
-        "Battle"
-      ],
-      "rating_history": [
-        {
-          "kvk": 11,
-          "final_rating": 49.0,
-          "prep_effective": 41.1,
-          "battle_effective": 56.9
-        }
-      ]
-    },
-    {
-      "kingdom": 1375,
-      "rank": 1137,
+      "rank": 1127,
       "final_rating": 49.0,
       "prep": {
         "base_elo": 39.1,
@@ -96962,6 +96542,426 @@
     },
     {
       "kingdom": 1400,
+      "rank": 1128,
+      "final_rating": 49.0,
+      "prep": {
+        "base_elo": 39.1,
+        "form": 0.0,
+        "streak_factor": 0.0,
+        "effective_rating": 41.1,
+        "current_streak": 0,
+        "results": [
+          "L"
+        ]
+      },
+      "battle": {
+        "base_elo": 41.2,
+        "form": 10.0,
+        "streak_factor": 3.8,
+        "effective_rating": 56.9,
+        "current_streak": 1,
+        "results": [
+          "W"
+        ]
+      },
+      "experience": 2.0,
+      "total_kvks": 1,
+      "domination_modifier": 0.0,
+      "invasion_modifier": 0.0,
+      "dominations_last_5": 0,
+      "invasions_last_5": 0,
+      "match_history": [
+        "Battle"
+      ],
+      "rating_history": [
+        {
+          "kvk": 11,
+          "final_rating": 49.0,
+          "prep_effective": 41.1,
+          "battle_effective": 56.9
+        }
+      ]
+    },
+    {
+      "kingdom": 1311,
+      "rank": 1129,
+      "final_rating": 49.0,
+      "prep": {
+        "base_elo": 39.1,
+        "form": 0.0,
+        "streak_factor": 0.0,
+        "effective_rating": 41.1,
+        "current_streak": 0,
+        "results": [
+          "L"
+        ]
+      },
+      "battle": {
+        "base_elo": 41.2,
+        "form": 10.0,
+        "streak_factor": 3.8,
+        "effective_rating": 56.9,
+        "current_streak": 1,
+        "results": [
+          "W"
+        ]
+      },
+      "experience": 2.0,
+      "total_kvks": 1,
+      "domination_modifier": 0.0,
+      "invasion_modifier": 0.0,
+      "dominations_last_5": 0,
+      "invasions_last_5": 0,
+      "match_history": [
+        "Battle"
+      ],
+      "rating_history": [
+        {
+          "kvk": 11,
+          "final_rating": 49.0,
+          "prep_effective": 41.1,
+          "battle_effective": 56.9
+        }
+      ]
+    },
+    {
+      "kingdom": 1338,
+      "rank": 1130,
+      "final_rating": 49.0,
+      "prep": {
+        "base_elo": 41.2,
+        "form": 10.0,
+        "streak_factor": 3.8,
+        "effective_rating": 56.9,
+        "current_streak": 1,
+        "results": [
+          "W"
+        ]
+      },
+      "battle": {
+        "base_elo": 39.1,
+        "form": 0.0,
+        "streak_factor": 0.0,
+        "effective_rating": 41.1,
+        "current_streak": 0,
+        "results": [
+          "L"
+        ]
+      },
+      "experience": 2.0,
+      "total_kvks": 1,
+      "domination_modifier": 0.0,
+      "invasion_modifier": 0.0,
+      "dominations_last_5": 0,
+      "invasions_last_5": 0,
+      "match_history": [
+        "Preparation"
+      ],
+      "rating_history": [
+        {
+          "kvk": 11,
+          "final_rating": 49.0,
+          "prep_effective": 56.9,
+          "battle_effective": 41.1
+        }
+      ]
+    },
+    {
+      "kingdom": 1397,
+      "rank": 1131,
+      "final_rating": 49.0,
+      "prep": {
+        "base_elo": 39.1,
+        "form": 0.0,
+        "streak_factor": 0.0,
+        "effective_rating": 41.1,
+        "current_streak": 0,
+        "results": [
+          "L"
+        ]
+      },
+      "battle": {
+        "base_elo": 41.2,
+        "form": 10.0,
+        "streak_factor": 3.8,
+        "effective_rating": 56.9,
+        "current_streak": 1,
+        "results": [
+          "W"
+        ]
+      },
+      "experience": 2.0,
+      "total_kvks": 1,
+      "domination_modifier": 0.0,
+      "invasion_modifier": 0.0,
+      "dominations_last_5": 0,
+      "invasions_last_5": 0,
+      "match_history": [
+        "Battle"
+      ],
+      "rating_history": [
+        {
+          "kvk": 11,
+          "final_rating": 49.0,
+          "prep_effective": 41.1,
+          "battle_effective": 56.9
+        }
+      ]
+    },
+    {
+      "kingdom": 1367,
+      "rank": 1132,
+      "final_rating": 49.0,
+      "prep": {
+        "base_elo": 41.2,
+        "form": 10.0,
+        "streak_factor": 3.8,
+        "effective_rating": 56.9,
+        "current_streak": 1,
+        "results": [
+          "W"
+        ]
+      },
+      "battle": {
+        "base_elo": 39.1,
+        "form": 0.0,
+        "streak_factor": 0.0,
+        "effective_rating": 41.1,
+        "current_streak": 0,
+        "results": [
+          "L"
+        ]
+      },
+      "experience": 2.0,
+      "total_kvks": 1,
+      "domination_modifier": 0.0,
+      "invasion_modifier": 0.0,
+      "dominations_last_5": 0,
+      "invasions_last_5": 0,
+      "match_history": [
+        "Preparation"
+      ],
+      "rating_history": [
+        {
+          "kvk": 11,
+          "final_rating": 49.0,
+          "prep_effective": 56.9,
+          "battle_effective": 41.1
+        }
+      ]
+    },
+    {
+      "kingdom": 1307,
+      "rank": 1133,
+      "final_rating": 49.0,
+      "prep": {
+        "base_elo": 39.1,
+        "form": 0.0,
+        "streak_factor": 0.0,
+        "effective_rating": 41.1,
+        "current_streak": 0,
+        "results": [
+          "L"
+        ]
+      },
+      "battle": {
+        "base_elo": 41.2,
+        "form": 10.0,
+        "streak_factor": 3.8,
+        "effective_rating": 56.9,
+        "current_streak": 1,
+        "results": [
+          "W"
+        ]
+      },
+      "experience": 2.0,
+      "total_kvks": 1,
+      "domination_modifier": 0.0,
+      "invasion_modifier": 0.0,
+      "dominations_last_5": 0,
+      "invasions_last_5": 0,
+      "match_history": [
+        "Battle"
+      ],
+      "rating_history": [
+        {
+          "kvk": 11,
+          "final_rating": 49.0,
+          "prep_effective": 41.1,
+          "battle_effective": 56.9
+        }
+      ]
+    },
+    {
+      "kingdom": 1382,
+      "rank": 1134,
+      "final_rating": 49.0,
+      "prep": {
+        "base_elo": 41.2,
+        "form": 10.0,
+        "streak_factor": 3.8,
+        "effective_rating": 56.9,
+        "current_streak": 1,
+        "results": [
+          "W"
+        ]
+      },
+      "battle": {
+        "base_elo": 39.1,
+        "form": 0.0,
+        "streak_factor": 0.0,
+        "effective_rating": 41.1,
+        "current_streak": 0,
+        "results": [
+          "L"
+        ]
+      },
+      "experience": 2.0,
+      "total_kvks": 1,
+      "domination_modifier": 0.0,
+      "invasion_modifier": 0.0,
+      "dominations_last_5": 0,
+      "invasions_last_5": 0,
+      "match_history": [
+        "Preparation"
+      ],
+      "rating_history": [
+        {
+          "kvk": 11,
+          "final_rating": 49.0,
+          "prep_effective": 56.9,
+          "battle_effective": 41.1
+        }
+      ]
+    },
+    {
+      "kingdom": 1391,
+      "rank": 1135,
+      "final_rating": 49.0,
+      "prep": {
+        "base_elo": 41.2,
+        "form": 10.0,
+        "streak_factor": 3.8,
+        "effective_rating": 56.9,
+        "current_streak": 1,
+        "results": [
+          "W"
+        ]
+      },
+      "battle": {
+        "base_elo": 39.1,
+        "form": 0.0,
+        "streak_factor": 0.0,
+        "effective_rating": 41.1,
+        "current_streak": 0,
+        "results": [
+          "L"
+        ]
+      },
+      "experience": 2.0,
+      "total_kvks": 1,
+      "domination_modifier": 0.0,
+      "invasion_modifier": 0.0,
+      "dominations_last_5": 0,
+      "invasions_last_5": 0,
+      "match_history": [
+        "Preparation"
+      ],
+      "rating_history": [
+        {
+          "kvk": 11,
+          "final_rating": 49.0,
+          "prep_effective": 56.9,
+          "battle_effective": 41.1
+        }
+      ]
+    },
+    {
+      "kingdom": 1322,
+      "rank": 1136,
+      "final_rating": 49.0,
+      "prep": {
+        "base_elo": 41.2,
+        "form": 10.0,
+        "streak_factor": 3.8,
+        "effective_rating": 56.9,
+        "current_streak": 1,
+        "results": [
+          "W"
+        ]
+      },
+      "battle": {
+        "base_elo": 39.1,
+        "form": 0.0,
+        "streak_factor": 0.0,
+        "effective_rating": 41.1,
+        "current_streak": 0,
+        "results": [
+          "L"
+        ]
+      },
+      "experience": 2.0,
+      "total_kvks": 1,
+      "domination_modifier": 0.0,
+      "invasion_modifier": 0.0,
+      "dominations_last_5": 0,
+      "invasions_last_5": 0,
+      "match_history": [
+        "Preparation"
+      ],
+      "rating_history": [
+        {
+          "kvk": 11,
+          "final_rating": 49.0,
+          "prep_effective": 56.9,
+          "battle_effective": 41.1
+        }
+      ]
+    },
+    {
+      "kingdom": 1352,
+      "rank": 1137,
+      "final_rating": 49.0,
+      "prep": {
+        "base_elo": 41.2,
+        "form": 10.0,
+        "streak_factor": 3.8,
+        "effective_rating": 56.9,
+        "current_streak": 1,
+        "results": [
+          "W"
+        ]
+      },
+      "battle": {
+        "base_elo": 39.1,
+        "form": 0.0,
+        "streak_factor": 0.0,
+        "effective_rating": 41.1,
+        "current_streak": 0,
+        "results": [
+          "L"
+        ]
+      },
+      "experience": 2.0,
+      "total_kvks": 1,
+      "domination_modifier": 0.0,
+      "invasion_modifier": 0.0,
+      "dominations_last_5": 0,
+      "invasions_last_5": 0,
+      "match_history": [
+        "Preparation"
+      ],
+      "rating_history": [
+        {
+          "kvk": 11,
+          "final_rating": 49.0,
+          "prep_effective": 56.9,
+          "battle_effective": 41.1
+        }
+      ]
+    },
+    {
+      "kingdom": 1385,
       "rank": 1138,
       "final_rating": 49.0,
       "prep": {
@@ -97003,20 +97003,10 @@
       ]
     },
     {
-      "kingdom": 1378,
+      "kingdom": 1327,
       "rank": 1139,
       "final_rating": 49.0,
       "prep": {
-        "base_elo": 39.1,
-        "form": 0.0,
-        "streak_factor": 0.0,
-        "effective_rating": 41.1,
-        "current_streak": 0,
-        "results": [
-          "L"
-        ]
-      },
-      "battle": {
         "base_elo": 41.2,
         "form": 10.0,
         "streak_factor": 3.8,
@@ -97026,6 +97016,16 @@
           "W"
         ]
       },
+      "battle": {
+        "base_elo": 39.1,
+        "form": 0.0,
+        "streak_factor": 0.0,
+        "effective_rating": 41.1,
+        "current_streak": 0,
+        "results": [
+          "L"
+        ]
+      },
       "experience": 2.0,
       "total_kvks": 1,
       "domination_modifier": 0.0,
@@ -97033,230 +97033,20 @@
       "dominations_last_5": 0,
       "invasions_last_5": 0,
       "match_history": [
-        "Battle"
+        "Preparation"
       ],
       "rating_history": [
         {
           "kvk": 11,
           "final_rating": 49.0,
-          "prep_effective": 41.1,
-          "battle_effective": 56.9
+          "prep_effective": 56.9,
+          "battle_effective": 41.1
         }
       ]
     },
     {
-      "kingdom": 1403,
+      "kingdom": 1372,
       "rank": 1140,
-      "final_rating": 49.0,
-      "prep": {
-        "base_elo": 39.1,
-        "form": 0.0,
-        "streak_factor": 0.0,
-        "effective_rating": 41.1,
-        "current_streak": 0,
-        "results": [
-          "L"
-        ]
-      },
-      "battle": {
-        "base_elo": 41.2,
-        "form": 10.0,
-        "streak_factor": 3.8,
-        "effective_rating": 56.9,
-        "current_streak": 1,
-        "results": [
-          "W"
-        ]
-      },
-      "experience": 2.0,
-      "total_kvks": 1,
-      "domination_modifier": 0.0,
-      "invasion_modifier": 0.0,
-      "dominations_last_5": 0,
-      "invasions_last_5": 0,
-      "match_history": [
-        "Battle"
-      ],
-      "rating_history": [
-        {
-          "kvk": 11,
-          "final_rating": 49.0,
-          "prep_effective": 41.1,
-          "battle_effective": 56.9
-        }
-      ]
-    },
-    {
-      "kingdom": 1401,
-      "rank": 1141,
-      "final_rating": 49.0,
-      "prep": {
-        "base_elo": 41.2,
-        "form": 10.0,
-        "streak_factor": 3.8,
-        "effective_rating": 56.9,
-        "current_streak": 1,
-        "results": [
-          "W"
-        ]
-      },
-      "battle": {
-        "base_elo": 39.1,
-        "form": 0.0,
-        "streak_factor": 0.0,
-        "effective_rating": 41.1,
-        "current_streak": 0,
-        "results": [
-          "L"
-        ]
-      },
-      "experience": 2.0,
-      "total_kvks": 1,
-      "domination_modifier": 0.0,
-      "invasion_modifier": 0.0,
-      "dominations_last_5": 0,
-      "invasions_last_5": 0,
-      "match_history": [
-        "Preparation"
-      ],
-      "rating_history": [
-        {
-          "kvk": 11,
-          "final_rating": 49.0,
-          "prep_effective": 56.9,
-          "battle_effective": 41.1
-        }
-      ]
-    },
-    {
-      "kingdom": 1395,
-      "rank": 1142,
-      "final_rating": 49.0,
-      "prep": {
-        "base_elo": 39.1,
-        "form": 0.0,
-        "streak_factor": 0.0,
-        "effective_rating": 41.1,
-        "current_streak": 0,
-        "results": [
-          "L"
-        ]
-      },
-      "battle": {
-        "base_elo": 41.2,
-        "form": 10.0,
-        "streak_factor": 3.8,
-        "effective_rating": 56.9,
-        "current_streak": 1,
-        "results": [
-          "W"
-        ]
-      },
-      "experience": 2.0,
-      "total_kvks": 1,
-      "domination_modifier": 0.0,
-      "invasion_modifier": 0.0,
-      "dominations_last_5": 0,
-      "invasions_last_5": 0,
-      "match_history": [
-        "Battle"
-      ],
-      "rating_history": [
-        {
-          "kvk": 11,
-          "final_rating": 49.0,
-          "prep_effective": 41.1,
-          "battle_effective": 56.9
-        }
-      ]
-    },
-    {
-      "kingdom": 1322,
-      "rank": 1143,
-      "final_rating": 49.0,
-      "prep": {
-        "base_elo": 41.2,
-        "form": 10.0,
-        "streak_factor": 3.8,
-        "effective_rating": 56.9,
-        "current_streak": 1,
-        "results": [
-          "W"
-        ]
-      },
-      "battle": {
-        "base_elo": 39.1,
-        "form": 0.0,
-        "streak_factor": 0.0,
-        "effective_rating": 41.1,
-        "current_streak": 0,
-        "results": [
-          "L"
-        ]
-      },
-      "experience": 2.0,
-      "total_kvks": 1,
-      "domination_modifier": 0.0,
-      "invasion_modifier": 0.0,
-      "dominations_last_5": 0,
-      "invasions_last_5": 0,
-      "match_history": [
-        "Preparation"
-      ],
-      "rating_history": [
-        {
-          "kvk": 11,
-          "final_rating": 49.0,
-          "prep_effective": 56.9,
-          "battle_effective": 41.1
-        }
-      ]
-    },
-    {
-      "kingdom": 1310,
-      "rank": 1144,
-      "final_rating": 49.0,
-      "prep": {
-        "base_elo": 39.1,
-        "form": 0.0,
-        "streak_factor": 0.0,
-        "effective_rating": 41.1,
-        "current_streak": 0,
-        "results": [
-          "L"
-        ]
-      },
-      "battle": {
-        "base_elo": 41.2,
-        "form": 10.0,
-        "streak_factor": 3.8,
-        "effective_rating": 56.9,
-        "current_streak": 1,
-        "results": [
-          "W"
-        ]
-      },
-      "experience": 2.0,
-      "total_kvks": 1,
-      "domination_modifier": 0.0,
-      "invasion_modifier": 0.0,
-      "dominations_last_5": 0,
-      "invasions_last_5": 0,
-      "match_history": [
-        "Battle"
-      ],
-      "rating_history": [
-        {
-          "kvk": 11,
-          "final_rating": 49.0,
-          "prep_effective": 41.1,
-          "battle_effective": 56.9
-        }
-      ]
-    },
-    {
-      "kingdom": 1327,
-      "rank": 1145,
       "final_rating": 49.0,
       "prep": {
         "base_elo": 41.2,
@@ -97298,6 +97088,216 @@
     },
     {
       "kingdom": 1330,
+      "rank": 1141,
+      "final_rating": 49.0,
+      "prep": {
+        "base_elo": 39.1,
+        "form": 0.0,
+        "streak_factor": 0.0,
+        "effective_rating": 41.1,
+        "current_streak": 0,
+        "results": [
+          "L"
+        ]
+      },
+      "battle": {
+        "base_elo": 41.2,
+        "form": 10.0,
+        "streak_factor": 3.8,
+        "effective_rating": 56.9,
+        "current_streak": 1,
+        "results": [
+          "W"
+        ]
+      },
+      "experience": 2.0,
+      "total_kvks": 1,
+      "domination_modifier": 0.0,
+      "invasion_modifier": 0.0,
+      "dominations_last_5": 0,
+      "invasions_last_5": 0,
+      "match_history": [
+        "Battle"
+      ],
+      "rating_history": [
+        {
+          "kvk": 11,
+          "final_rating": 49.0,
+          "prep_effective": 41.1,
+          "battle_effective": 56.9
+        }
+      ]
+    },
+    {
+      "kingdom": 1316,
+      "rank": 1142,
+      "final_rating": 49.0,
+      "prep": {
+        "base_elo": 39.1,
+        "form": 0.0,
+        "streak_factor": 0.0,
+        "effective_rating": 41.1,
+        "current_streak": 0,
+        "results": [
+          "L"
+        ]
+      },
+      "battle": {
+        "base_elo": 41.2,
+        "form": 10.0,
+        "streak_factor": 3.8,
+        "effective_rating": 56.9,
+        "current_streak": 1,
+        "results": [
+          "W"
+        ]
+      },
+      "experience": 2.0,
+      "total_kvks": 1,
+      "domination_modifier": 0.0,
+      "invasion_modifier": 0.0,
+      "dominations_last_5": 0,
+      "invasions_last_5": 0,
+      "match_history": [
+        "Battle"
+      ],
+      "rating_history": [
+        {
+          "kvk": 11,
+          "final_rating": 49.0,
+          "prep_effective": 41.1,
+          "battle_effective": 56.9
+        }
+      ]
+    },
+    {
+      "kingdom": 1313,
+      "rank": 1143,
+      "final_rating": 49.0,
+      "prep": {
+        "base_elo": 41.2,
+        "form": 10.0,
+        "streak_factor": 3.8,
+        "effective_rating": 56.9,
+        "current_streak": 1,
+        "results": [
+          "W"
+        ]
+      },
+      "battle": {
+        "base_elo": 39.1,
+        "form": 0.0,
+        "streak_factor": 0.0,
+        "effective_rating": 41.1,
+        "current_streak": 0,
+        "results": [
+          "L"
+        ]
+      },
+      "experience": 2.0,
+      "total_kvks": 1,
+      "domination_modifier": 0.0,
+      "invasion_modifier": 0.0,
+      "dominations_last_5": 0,
+      "invasions_last_5": 0,
+      "match_history": [
+        "Preparation"
+      ],
+      "rating_history": [
+        {
+          "kvk": 11,
+          "final_rating": 49.0,
+          "prep_effective": 56.9,
+          "battle_effective": 41.1
+        }
+      ]
+    },
+    {
+      "kingdom": 1370,
+      "rank": 1144,
+      "final_rating": 49.0,
+      "prep": {
+        "base_elo": 39.1,
+        "form": 0.0,
+        "streak_factor": 0.0,
+        "effective_rating": 41.1,
+        "current_streak": 0,
+        "results": [
+          "L"
+        ]
+      },
+      "battle": {
+        "base_elo": 41.2,
+        "form": 10.0,
+        "streak_factor": 3.8,
+        "effective_rating": 56.9,
+        "current_streak": 1,
+        "results": [
+          "W"
+        ]
+      },
+      "experience": 2.0,
+      "total_kvks": 1,
+      "domination_modifier": 0.0,
+      "invasion_modifier": 0.0,
+      "dominations_last_5": 0,
+      "invasions_last_5": 0,
+      "match_history": [
+        "Battle"
+      ],
+      "rating_history": [
+        {
+          "kvk": 11,
+          "final_rating": 49.0,
+          "prep_effective": 41.1,
+          "battle_effective": 56.9
+        }
+      ]
+    },
+    {
+      "kingdom": 1403,
+      "rank": 1145,
+      "final_rating": 49.0,
+      "prep": {
+        "base_elo": 39.1,
+        "form": 0.0,
+        "streak_factor": 0.0,
+        "effective_rating": 41.1,
+        "current_streak": 0,
+        "results": [
+          "L"
+        ]
+      },
+      "battle": {
+        "base_elo": 41.2,
+        "form": 10.0,
+        "streak_factor": 3.8,
+        "effective_rating": 56.9,
+        "current_streak": 1,
+        "results": [
+          "W"
+        ]
+      },
+      "experience": 2.0,
+      "total_kvks": 1,
+      "domination_modifier": 0.0,
+      "invasion_modifier": 0.0,
+      "dominations_last_5": 0,
+      "invasions_last_5": 0,
+      "match_history": [
+        "Battle"
+      ],
+      "rating_history": [
+        {
+          "kvk": 11,
+          "final_rating": 49.0,
+          "prep_effective": 41.1,
+          "battle_effective": 56.9
+        }
+      ]
+    },
+    {
+      "kingdom": 1354,
       "rank": 1146,
       "final_rating": 49.0,
       "prep": {
@@ -97339,50 +97339,8 @@
       ]
     },
     {
-      "kingdom": 1371,
+      "kingdom": 1395,
       "rank": 1147,
-      "final_rating": 49.0,
-      "prep": {
-        "base_elo": 41.2,
-        "form": 10.0,
-        "streak_factor": 3.8,
-        "effective_rating": 56.9,
-        "current_streak": 1,
-        "results": [
-          "W"
-        ]
-      },
-      "battle": {
-        "base_elo": 39.1,
-        "form": 0.0,
-        "streak_factor": 0.0,
-        "effective_rating": 41.1,
-        "current_streak": 0,
-        "results": [
-          "L"
-        ]
-      },
-      "experience": 2.0,
-      "total_kvks": 1,
-      "domination_modifier": 0.0,
-      "invasion_modifier": 0.0,
-      "dominations_last_5": 0,
-      "invasions_last_5": 0,
-      "match_history": [
-        "Preparation"
-      ],
-      "rating_history": [
-        {
-          "kvk": 11,
-          "final_rating": 49.0,
-          "prep_effective": 56.9,
-          "battle_effective": 41.1
-        }
-      ]
-    },
-    {
-      "kingdom": 1354,
-      "rank": 1148,
       "final_rating": 49.0,
       "prep": {
         "base_elo": 39.1,
@@ -97423,7 +97381,49 @@
       ]
     },
     {
-      "kingdom": 1397,
+      "kingdom": 1390,
+      "rank": 1148,
+      "final_rating": 49.0,
+      "prep": {
+        "base_elo": 41.2,
+        "form": 10.0,
+        "streak_factor": 3.8,
+        "effective_rating": 56.9,
+        "current_streak": 1,
+        "results": [
+          "W"
+        ]
+      },
+      "battle": {
+        "base_elo": 39.1,
+        "form": 0.0,
+        "streak_factor": 0.0,
+        "effective_rating": 41.1,
+        "current_streak": 0,
+        "results": [
+          "L"
+        ]
+      },
+      "experience": 2.0,
+      "total_kvks": 1,
+      "domination_modifier": 0.0,
+      "invasion_modifier": 0.0,
+      "dominations_last_5": 0,
+      "invasions_last_5": 0,
+      "match_history": [
+        "Preparation"
+      ],
+      "rating_history": [
+        {
+          "kvk": 11,
+          "final_rating": 49.0,
+          "prep_effective": 56.9,
+          "battle_effective": 41.1
+        }
+      ]
+    },
+    {
+      "kingdom": 1360,
       "rank": 1149,
       "final_rating": 49.0,
       "prep": {
@@ -97525,68 +97525,8 @@
       ]
     },
     {
-      "kingdom": 1168,
-      "rank": 1151,
-      "final_rating": 49.0,
-      "prep": {
-        "base_elo": 37.0,
-        "form": 0.0,
-        "streak_factor": 0.0,
-        "effective_rating": 43.0,
-        "current_streak": 0,
-        "results": [
-          "L",
-          "L",
-          "L"
-        ]
-      },
-      "battle": {
-        "base_elo": 40.5,
-        "form": 6.7,
-        "streak_factor": 3.8,
-        "effective_rating": 56.9,
-        "current_streak": 1,
-        "results": [
-          "W",
-          "L",
-          "W"
-        ]
-      },
-      "experience": 6.0,
-      "total_kvks": 3,
-      "domination_modifier": 0.0,
-      "invasion_modifier": -1.0,
-      "dominations_last_5": 0,
-      "invasions_last_5": 1,
-      "match_history": [
-        "Battle",
-        "Loss",
-        "Battle"
-      ],
-      "rating_history": [
-        {
-          "kvk": 9,
-          "final_rating": 49.0,
-          "prep_effective": 41.1,
-          "battle_effective": 56.9
-        },
-        {
-          "kvk": 10,
-          "final_rating": 45.7,
-          "prep_effective": 42.1,
-          "battle_effective": 51.3
-        },
-        {
-          "kvk": 11,
-          "final_rating": 49.0,
-          "prep_effective": 43.0,
-          "battle_effective": 56.9
-        }
-      ]
-    },
-    {
       "kingdom": 1174,
-      "rank": 1152,
+      "rank": 1151,
       "final_rating": 49.0,
       "prep": {
         "base_elo": 40.5,
@@ -97641,6 +97581,66 @@
           "final_rating": 49.0,
           "prep_effective": 56.9,
           "battle_effective": 43.0
+        }
+      ]
+    },
+    {
+      "kingdom": 1168,
+      "rank": 1152,
+      "final_rating": 49.0,
+      "prep": {
+        "base_elo": 37.0,
+        "form": 0.0,
+        "streak_factor": 0.0,
+        "effective_rating": 43.0,
+        "current_streak": 0,
+        "results": [
+          "L",
+          "L",
+          "L"
+        ]
+      },
+      "battle": {
+        "base_elo": 40.5,
+        "form": 6.7,
+        "streak_factor": 3.8,
+        "effective_rating": 56.9,
+        "current_streak": 1,
+        "results": [
+          "W",
+          "L",
+          "W"
+        ]
+      },
+      "experience": 6.0,
+      "total_kvks": 3,
+      "domination_modifier": 0.0,
+      "invasion_modifier": -1.0,
+      "dominations_last_5": 0,
+      "invasions_last_5": 1,
+      "match_history": [
+        "Battle",
+        "Loss",
+        "Battle"
+      ],
+      "rating_history": [
+        {
+          "kvk": 9,
+          "final_rating": 49.0,
+          "prep_effective": 41.1,
+          "battle_effective": 56.9
+        },
+        {
+          "kvk": 10,
+          "final_rating": 45.7,
+          "prep_effective": 42.1,
+          "battle_effective": 51.3
+        },
+        {
+          "kvk": 11,
+          "final_rating": 49.0,
+          "prep_effective": 43.0,
+          "battle_effective": 56.9
         }
       ]
     },
@@ -100378,110 +100378,8 @@
       ]
     },
     {
-      "kingdom": 1274,
+      "kingdom": 1231,
       "rank": 1186,
-      "final_rating": 47.5,
-      "prep": {
-        "base_elo": 42.0,
-        "form": 5.0,
-        "streak_factor": 3.8,
-        "effective_rating": 54.8,
-        "current_streak": 1,
-        "results": [
-          "L",
-          "W"
-        ]
-      },
-      "battle": {
-        "base_elo": 38.1,
-        "form": 0.0,
-        "streak_factor": 0.0,
-        "effective_rating": 42.1,
-        "current_streak": 0,
-        "results": [
-          "L",
-          "L"
-        ]
-      },
-      "experience": 4.0,
-      "total_kvks": 2,
-      "domination_modifier": 0.0,
-      "invasion_modifier": -1.0,
-      "dominations_last_5": 0,
-      "invasions_last_5": 1,
-      "match_history": [
-        "Loss",
-        "Preparation"
-      ],
-      "rating_history": [
-        {
-          "kvk": 10,
-          "final_rating": 40.1,
-          "prep_effective": 41.1,
-          "battle_effective": 41.1
-        },
-        {
-          "kvk": 11,
-          "final_rating": 47.5,
-          "prep_effective": 54.8,
-          "battle_effective": 42.1
-        }
-      ]
-    },
-    {
-      "kingdom": 1278,
-      "rank": 1187,
-      "final_rating": 47.5,
-      "prep": {
-        "base_elo": 38.1,
-        "form": 0.0,
-        "streak_factor": 0.0,
-        "effective_rating": 42.1,
-        "current_streak": 0,
-        "results": [
-          "L",
-          "L"
-        ]
-      },
-      "battle": {
-        "base_elo": 42.0,
-        "form": 5.0,
-        "streak_factor": 3.8,
-        "effective_rating": 54.8,
-        "current_streak": 1,
-        "results": [
-          "L",
-          "W"
-        ]
-      },
-      "experience": 4.0,
-      "total_kvks": 2,
-      "domination_modifier": 0.0,
-      "invasion_modifier": -1.0,
-      "dominations_last_5": 0,
-      "invasions_last_5": 1,
-      "match_history": [
-        "Loss",
-        "Battle"
-      ],
-      "rating_history": [
-        {
-          "kvk": 10,
-          "final_rating": 40.1,
-          "prep_effective": 41.1,
-          "battle_effective": 41.1
-        },
-        {
-          "kvk": 11,
-          "final_rating": 47.5,
-          "prep_effective": 42.1,
-          "battle_effective": 54.8
-        }
-      ]
-    },
-    {
-      "kingdom": 1202,
-      "rank": 1188,
       "final_rating": 47.5,
       "prep": {
         "base_elo": 38.1,
@@ -100532,7 +100430,7 @@
     },
     {
       "kingdom": 1257,
-      "rank": 1189,
+      "rank": 1187,
       "final_rating": 47.5,
       "prep": {
         "base_elo": 38.1,
@@ -100583,7 +100481,7 @@
     },
     {
       "kingdom": 1218,
-      "rank": 1190,
+      "rank": 1188,
       "final_rating": 47.5,
       "prep": {
         "base_elo": 38.1,
@@ -100634,7 +100532,7 @@
     },
     {
       "kingdom": 1255,
-      "rank": 1191,
+      "rank": 1189,
       "final_rating": 47.5,
       "prep": {
         "base_elo": 42.0,
@@ -100685,6 +100583,108 @@
     },
     {
       "kingdom": 1216,
+      "rank": 1190,
+      "final_rating": 47.5,
+      "prep": {
+        "base_elo": 38.1,
+        "form": 0.0,
+        "streak_factor": 0.0,
+        "effective_rating": 42.1,
+        "current_streak": 0,
+        "results": [
+          "L",
+          "L"
+        ]
+      },
+      "battle": {
+        "base_elo": 42.0,
+        "form": 5.0,
+        "streak_factor": 3.8,
+        "effective_rating": 54.8,
+        "current_streak": 1,
+        "results": [
+          "L",
+          "W"
+        ]
+      },
+      "experience": 4.0,
+      "total_kvks": 2,
+      "domination_modifier": 0.0,
+      "invasion_modifier": -1.0,
+      "dominations_last_5": 0,
+      "invasions_last_5": 1,
+      "match_history": [
+        "Loss",
+        "Battle"
+      ],
+      "rating_history": [
+        {
+          "kvk": 10,
+          "final_rating": 40.1,
+          "prep_effective": 41.1,
+          "battle_effective": 41.1
+        },
+        {
+          "kvk": 11,
+          "final_rating": 47.5,
+          "prep_effective": 42.1,
+          "battle_effective": 54.8
+        }
+      ]
+    },
+    {
+      "kingdom": 1278,
+      "rank": 1191,
+      "final_rating": 47.5,
+      "prep": {
+        "base_elo": 38.1,
+        "form": 0.0,
+        "streak_factor": 0.0,
+        "effective_rating": 42.1,
+        "current_streak": 0,
+        "results": [
+          "L",
+          "L"
+        ]
+      },
+      "battle": {
+        "base_elo": 42.0,
+        "form": 5.0,
+        "streak_factor": 3.8,
+        "effective_rating": 54.8,
+        "current_streak": 1,
+        "results": [
+          "L",
+          "W"
+        ]
+      },
+      "experience": 4.0,
+      "total_kvks": 2,
+      "domination_modifier": 0.0,
+      "invasion_modifier": -1.0,
+      "dominations_last_5": 0,
+      "invasions_last_5": 1,
+      "match_history": [
+        "Loss",
+        "Battle"
+      ],
+      "rating_history": [
+        {
+          "kvk": 10,
+          "final_rating": 40.1,
+          "prep_effective": 41.1,
+          "battle_effective": 41.1
+        },
+        {
+          "kvk": 11,
+          "final_rating": 47.5,
+          "prep_effective": 42.1,
+          "battle_effective": 54.8
+        }
+      ]
+    },
+    {
+      "kingdom": 1202,
       "rank": 1192,
       "final_rating": 47.5,
       "prep": {
@@ -100735,21 +100735,10 @@
       ]
     },
     {
-      "kingdom": 1231,
+      "kingdom": 1274,
       "rank": 1193,
       "final_rating": 47.5,
       "prep": {
-        "base_elo": 38.1,
-        "form": 0.0,
-        "streak_factor": 0.0,
-        "effective_rating": 42.1,
-        "current_streak": 0,
-        "results": [
-          "L",
-          "L"
-        ]
-      },
-      "battle": {
         "base_elo": 42.0,
         "form": 5.0,
         "streak_factor": 3.8,
@@ -100760,6 +100749,17 @@
           "W"
         ]
       },
+      "battle": {
+        "base_elo": 38.1,
+        "form": 0.0,
+        "streak_factor": 0.0,
+        "effective_rating": 42.1,
+        "current_streak": 0,
+        "results": [
+          "L",
+          "L"
+        ]
+      },
       "experience": 4.0,
       "total_kvks": 2,
       "domination_modifier": 0.0,
@@ -100768,7 +100768,7 @@
       "invasions_last_5": 1,
       "match_history": [
         "Loss",
-        "Battle"
+        "Preparation"
       ],
       "rating_history": [
         {
@@ -100780,8 +100780,8 @@
         {
           "kvk": 11,
           "final_rating": 47.5,
-          "prep_effective": 42.1,
-          "battle_effective": 54.8
+          "prep_effective": 54.8,
+          "battle_effective": 42.1
         }
       ]
     },
@@ -101179,59 +101179,8 @@
       ]
     },
     {
-      "kingdom": 1212,
-      "rank": 1201,
-      "final_rating": 47.4,
-      "prep": {
-        "base_elo": 38.1,
-        "form": 0.0,
-        "streak_factor": 0.0,
-        "effective_rating": 42.1,
-        "current_streak": 0,
-        "results": [
-          "L",
-          "L"
-        ]
-      },
-      "battle": {
-        "base_elo": 41.9,
-        "form": 5.0,
-        "streak_factor": 3.8,
-        "effective_rating": 54.7,
-        "current_streak": 1,
-        "results": [
-          "L",
-          "W"
-        ]
-      },
-      "experience": 4.0,
-      "total_kvks": 2,
-      "domination_modifier": 0.0,
-      "invasion_modifier": -1.0,
-      "dominations_last_5": 0,
-      "invasions_last_5": 1,
-      "match_history": [
-        "Loss",
-        "Battle"
-      ],
-      "rating_history": [
-        {
-          "kvk": 10,
-          "final_rating": 40.1,
-          "prep_effective": 41.1,
-          "battle_effective": 41.1
-        },
-        {
-          "kvk": 11,
-          "final_rating": 47.4,
-          "prep_effective": 42.1,
-          "battle_effective": 54.7
-        }
-      ]
-    },
-    {
       "kingdom": 1203,
-      "rank": 1202,
+      "rank": 1201,
       "final_rating": 47.4,
       "prep": {
         "base_elo": 41.9,
@@ -101277,6 +101226,57 @@
           "final_rating": 47.4,
           "prep_effective": 54.7,
           "battle_effective": 42.1
+        }
+      ]
+    },
+    {
+      "kingdom": 1212,
+      "rank": 1202,
+      "final_rating": 47.4,
+      "prep": {
+        "base_elo": 38.1,
+        "form": 0.0,
+        "streak_factor": 0.0,
+        "effective_rating": 42.1,
+        "current_streak": 0,
+        "results": [
+          "L",
+          "L"
+        ]
+      },
+      "battle": {
+        "base_elo": 41.9,
+        "form": 5.0,
+        "streak_factor": 3.8,
+        "effective_rating": 54.7,
+        "current_streak": 1,
+        "results": [
+          "L",
+          "W"
+        ]
+      },
+      "experience": 4.0,
+      "total_kvks": 2,
+      "domination_modifier": 0.0,
+      "invasion_modifier": -1.0,
+      "dominations_last_5": 0,
+      "invasions_last_5": 1,
+      "match_history": [
+        "Loss",
+        "Battle"
+      ],
+      "rating_history": [
+        {
+          "kvk": 10,
+          "final_rating": 40.1,
+          "prep_effective": 41.1,
+          "battle_effective": 41.1
+        },
+        {
+          "kvk": 11,
+          "final_rating": 47.4,
+          "prep_effective": 42.1,
+          "battle_effective": 54.7
         }
       ]
     },
@@ -105268,21 +105268,10 @@
       ]
     },
     {
-      "kingdom": 1260,
+      "kingdom": 1289,
       "rank": 1249,
       "final_rating": 45.7,
       "prep": {
-        "base_elo": 38.1,
-        "form": 0.0,
-        "streak_factor": 0.0,
-        "effective_rating": 42.1,
-        "current_streak": 0,
-        "results": [
-          "L",
-          "L"
-        ]
-      },
-      "battle": {
         "base_elo": 39.3,
         "form": 5.0,
         "streak_factor": 3.0,
@@ -105293,6 +105282,17 @@
           "L"
         ]
       },
+      "battle": {
+        "base_elo": 38.1,
+        "form": 0.0,
+        "streak_factor": 0.0,
+        "effective_rating": 42.1,
+        "current_streak": 0,
+        "results": [
+          "L",
+          "L"
+        ]
+      },
       "experience": 4.0,
       "total_kvks": 2,
       "domination_modifier": 0.0,
@@ -105300,21 +105300,21 @@
       "dominations_last_5": 0,
       "invasions_last_5": 1,
       "match_history": [
-        "Battle",
+        "Preparation",
         "Loss"
       ],
       "rating_history": [
         {
           "kvk": 10,
           "final_rating": 49.0,
-          "prep_effective": 41.1,
-          "battle_effective": 56.9
+          "prep_effective": 56.9,
+          "battle_effective": 41.1
         },
         {
           "kvk": 11,
           "final_rating": 45.7,
-          "prep_effective": 42.1,
-          "battle_effective": 51.3
+          "prep_effective": 51.3,
+          "battle_effective": 42.1
         }
       ]
     },
@@ -105370,7 +105370,7 @@
       ]
     },
     {
-      "kingdom": 1289,
+      "kingdom": 1281,
       "rank": 1251,
       "final_rating": 45.7,
       "prep": {
@@ -105421,7 +105421,7 @@
       ]
     },
     {
-      "kingdom": 1196,
+      "kingdom": 1260,
       "rank": 1252,
       "final_rating": 45.7,
       "prep": {
@@ -105523,7 +105523,7 @@
       ]
     },
     {
-      "kingdom": 1281,
+      "kingdom": 1224,
       "rank": 1254,
       "final_rating": 45.7,
       "prep": {
@@ -105574,21 +105574,10 @@
       ]
     },
     {
-      "kingdom": 1224,
+      "kingdom": 1196,
       "rank": 1255,
       "final_rating": 45.7,
       "prep": {
-        "base_elo": 39.3,
-        "form": 5.0,
-        "streak_factor": 3.0,
-        "effective_rating": 51.3,
-        "current_streak": 0,
-        "results": [
-          "W",
-          "L"
-        ]
-      },
-      "battle": {
         "base_elo": 38.1,
         "form": 0.0,
         "streak_factor": 0.0,
@@ -105599,6 +105588,17 @@
           "L"
         ]
       },
+      "battle": {
+        "base_elo": 39.3,
+        "form": 5.0,
+        "streak_factor": 3.0,
+        "effective_rating": 51.3,
+        "current_streak": 0,
+        "results": [
+          "W",
+          "L"
+        ]
+      },
       "experience": 4.0,
       "total_kvks": 2,
       "domination_modifier": 0.0,
@@ -105606,21 +105606,21 @@
       "dominations_last_5": 0,
       "invasions_last_5": 1,
       "match_history": [
-        "Preparation",
+        "Battle",
         "Loss"
       ],
       "rating_history": [
         {
           "kvk": 10,
           "final_rating": 49.0,
-          "prep_effective": 56.9,
-          "battle_effective": 41.1
+          "prep_effective": 41.1,
+          "battle_effective": 56.9
         },
         {
           "kvk": 11,
           "final_rating": 45.7,
-          "prep_effective": 51.3,
-          "battle_effective": 42.1
+          "prep_effective": 42.1,
+          "battle_effective": 51.3
         }
       ]
     },
@@ -105841,7 +105841,7 @@
       ]
     },
     {
-      "kingdom": 1300,
+      "kingdom": 1247,
       "rank": 1259,
       "final_rating": 45.7,
       "prep": {
@@ -105892,7 +105892,7 @@
       ]
     },
     {
-      "kingdom": 1247,
+      "kingdom": 1300,
       "rank": 1260,
       "final_rating": 45.7,
       "prep": {
@@ -106063,7 +106063,7 @@
       ]
     },
     {
-      "kingdom": 1279,
+      "kingdom": 1270,
       "rank": 1263,
       "final_rating": 45.7,
       "prep": {
@@ -106114,21 +106114,10 @@
       ]
     },
     {
-      "kingdom": 1270,
+      "kingdom": 1200,
       "rank": 1264,
       "final_rating": 45.7,
       "prep": {
-        "base_elo": 38.1,
-        "form": 0.0,
-        "streak_factor": 0.0,
-        "effective_rating": 42.1,
-        "current_streak": 0,
-        "results": [
-          "L",
-          "L"
-        ]
-      },
-      "battle": {
         "base_elo": 39.3,
         "form": 5.0,
         "streak_factor": 3.0,
@@ -106139,6 +106128,17 @@
           "L"
         ]
       },
+      "battle": {
+        "base_elo": 38.1,
+        "form": 0.0,
+        "streak_factor": 0.0,
+        "effective_rating": 42.1,
+        "current_streak": 0,
+        "results": [
+          "L",
+          "L"
+        ]
+      },
       "experience": 4.0,
       "total_kvks": 2,
       "domination_modifier": 0.0,
@@ -106146,21 +106146,21 @@
       "dominations_last_5": 0,
       "invasions_last_5": 1,
       "match_history": [
-        "Battle",
+        "Preparation",
         "Loss"
       ],
       "rating_history": [
         {
           "kvk": 10,
           "final_rating": 49.0,
-          "prep_effective": 41.1,
-          "battle_effective": 56.9
+          "prep_effective": 56.9,
+          "battle_effective": 41.1
         },
         {
           "kvk": 11,
           "final_rating": 45.7,
-          "prep_effective": 42.1,
-          "battle_effective": 51.3
+          "prep_effective": 51.3,
+          "battle_effective": 42.1
         }
       ]
     },
@@ -106216,7 +106216,7 @@
       ]
     },
     {
-      "kingdom": 1200,
+      "kingdom": 1271,
       "rank": 1266,
       "final_rating": 45.7,
       "prep": {
@@ -106267,21 +106267,10 @@
       ]
     },
     {
-      "kingdom": 1271,
+      "kingdom": 1298,
       "rank": 1267,
       "final_rating": 45.7,
       "prep": {
-        "base_elo": 39.3,
-        "form": 5.0,
-        "streak_factor": 3.0,
-        "effective_rating": 51.3,
-        "current_streak": 0,
-        "results": [
-          "W",
-          "L"
-        ]
-      },
-      "battle": {
         "base_elo": 38.1,
         "form": 0.0,
         "streak_factor": 0.0,
@@ -106292,6 +106281,17 @@
           "L"
         ]
       },
+      "battle": {
+        "base_elo": 39.3,
+        "form": 5.0,
+        "streak_factor": 3.0,
+        "effective_rating": 51.3,
+        "current_streak": 0,
+        "results": [
+          "W",
+          "L"
+        ]
+      },
       "experience": 4.0,
       "total_kvks": 2,
       "domination_modifier": 0.0,
@@ -106299,26 +106299,26 @@
       "dominations_last_5": 0,
       "invasions_last_5": 1,
       "match_history": [
-        "Preparation",
+        "Battle",
         "Loss"
       ],
       "rating_history": [
         {
           "kvk": 10,
           "final_rating": 49.0,
-          "prep_effective": 56.9,
-          "battle_effective": 41.1
+          "prep_effective": 41.1,
+          "battle_effective": 56.9
         },
         {
           "kvk": 11,
           "final_rating": 45.7,
-          "prep_effective": 51.3,
-          "battle_effective": 42.1
+          "prep_effective": 42.1,
+          "battle_effective": 51.3
         }
       ]
     },
     {
-      "kingdom": 1298,
+      "kingdom": 1279,
       "rank": 1268,
       "final_rating": 45.7,
       "prep": {
@@ -111313,7 +111313,7 @@
       ]
     },
     {
-      "kingdom": 1380,
+      "kingdom": 1344,
       "rank": 1329,
       "final_rating": 40.1,
       "prep": {
@@ -111355,7 +111355,7 @@
       ]
     },
     {
-      "kingdom": 1349,
+      "kingdom": 1346,
       "rank": 1330,
       "final_rating": 40.1,
       "prep": {
@@ -111397,7 +111397,7 @@
       ]
     },
     {
-      "kingdom": 1331,
+      "kingdom": 1376,
       "rank": 1331,
       "final_rating": 40.1,
       "prep": {
@@ -111439,7 +111439,7 @@
       ]
     },
     {
-      "kingdom": 1315,
+      "kingdom": 1331,
       "rank": 1332,
       "final_rating": 40.1,
       "prep": {
@@ -111481,7 +111481,7 @@
       ]
     },
     {
-      "kingdom": 1381,
+      "kingdom": 1347,
       "rank": 1333,
       "final_rating": 40.1,
       "prep": {
@@ -111565,7 +111565,7 @@
       ]
     },
     {
-      "kingdom": 1324,
+      "kingdom": 1398,
       "rank": 1335,
       "final_rating": 40.1,
       "prep": {
@@ -111607,7 +111607,7 @@
       ]
     },
     {
-      "kingdom": 1328,
+      "kingdom": 1388,
       "rank": 1336,
       "final_rating": 40.1,
       "prep": {
@@ -111649,7 +111649,7 @@
       ]
     },
     {
-      "kingdom": 1399,
+      "kingdom": 1381,
       "rank": 1337,
       "final_rating": 40.1,
       "prep": {
@@ -111691,7 +111691,7 @@
       ]
     },
     {
-      "kingdom": 1355,
+      "kingdom": 1320,
       "rank": 1338,
       "final_rating": 40.1,
       "prep": {
@@ -111733,7 +111733,7 @@
       ]
     },
     {
-      "kingdom": 1317,
+      "kingdom": 1384,
       "rank": 1339,
       "final_rating": 40.1,
       "prep": {
@@ -111775,7 +111775,7 @@
       ]
     },
     {
-      "kingdom": 1344,
+      "kingdom": 1323,
       "rank": 1340,
       "final_rating": 40.1,
       "prep": {
@@ -111817,7 +111817,7 @@
       ]
     },
     {
-      "kingdom": 1384,
+      "kingdom": 1340,
       "rank": 1341,
       "final_rating": 40.1,
       "prep": {
@@ -111859,7 +111859,7 @@
       ]
     },
     {
-      "kingdom": 1325,
+      "kingdom": 1332,
       "rank": 1342,
       "final_rating": 40.1,
       "prep": {
@@ -111901,7 +111901,7 @@
       ]
     },
     {
-      "kingdom": 1388,
+      "kingdom": 1342,
       "rank": 1343,
       "final_rating": 40.1,
       "prep": {
@@ -111943,7 +111943,7 @@
       ]
     },
     {
-      "kingdom": 1342,
+      "kingdom": 1317,
       "rank": 1344,
       "final_rating": 40.1,
       "prep": {
@@ -111985,7 +111985,7 @@
       ]
     },
     {
-      "kingdom": 1326,
+      "kingdom": 1341,
       "rank": 1345,
       "final_rating": 40.1,
       "prep": {
@@ -112027,7 +112027,7 @@
       ]
     },
     {
-      "kingdom": 1383,
+      "kingdom": 1377,
       "rank": 1346,
       "final_rating": 40.1,
       "prep": {
@@ -112069,7 +112069,7 @@
       ]
     },
     {
-      "kingdom": 1341,
+      "kingdom": 1326,
       "rank": 1347,
       "final_rating": 40.1,
       "prep": {
@@ -112111,7 +112111,7 @@
       ]
     },
     {
-      "kingdom": 1369,
+      "kingdom": 1349,
       "rank": 1348,
       "final_rating": 40.1,
       "prep": {
@@ -112153,7 +112153,7 @@
       ]
     },
     {
-      "kingdom": 1333,
+      "kingdom": 1355,
       "rank": 1349,
       "final_rating": 40.1,
       "prep": {
@@ -112195,7 +112195,7 @@
       ]
     },
     {
-      "kingdom": 1347,
+      "kingdom": 1325,
       "rank": 1350,
       "final_rating": 40.1,
       "prep": {
@@ -112237,7 +112237,7 @@
       ]
     },
     {
-      "kingdom": 1340,
+      "kingdom": 1324,
       "rank": 1351,
       "final_rating": 40.1,
       "prep": {
@@ -112279,7 +112279,7 @@
       ]
     },
     {
-      "kingdom": 1320,
+      "kingdom": 1333,
       "rank": 1352,
       "final_rating": 40.1,
       "prep": {
@@ -112363,7 +112363,7 @@
       ]
     },
     {
-      "kingdom": 1398,
+      "kingdom": 1380,
       "rank": 1354,
       "final_rating": 40.1,
       "prep": {
@@ -112405,7 +112405,7 @@
       ]
     },
     {
-      "kingdom": 1332,
+      "kingdom": 1379,
       "rank": 1355,
       "final_rating": 40.1,
       "prep": {
@@ -112447,7 +112447,7 @@
       ]
     },
     {
-      "kingdom": 1379,
+      "kingdom": 1399,
       "rank": 1356,
       "final_rating": 40.1,
       "prep": {
@@ -112489,7 +112489,7 @@
       ]
     },
     {
-      "kingdom": 1323,
+      "kingdom": 1328,
       "rank": 1357,
       "final_rating": 40.1,
       "prep": {
@@ -112531,7 +112531,7 @@
       ]
     },
     {
-      "kingdom": 1377,
+      "kingdom": 1315,
       "rank": 1358,
       "final_rating": 40.1,
       "prep": {
@@ -112573,7 +112573,7 @@
       ]
     },
     {
-      "kingdom": 1376,
+      "kingdom": 1369,
       "rank": 1359,
       "final_rating": 40.1,
       "prep": {
@@ -112615,7 +112615,7 @@
       ]
     },
     {
-      "kingdom": 1346,
+      "kingdom": 1383,
       "rank": 1360,
       "final_rating": 40.1,
       "prep": {
@@ -113848,7 +113848,7 @@
       ]
     },
     {
-      "kingdom": 1246,
+      "kingdom": 1197,
       "rank": 1375,
       "final_rating": 39.1,
       "prep": {
@@ -113899,8 +113899,59 @@
       ]
     },
     {
-      "kingdom": 1127,
+      "kingdom": 1246,
       "rank": 1376,
+      "final_rating": 39.1,
+      "prep": {
+        "base_elo": 38.1,
+        "form": 0.0,
+        "streak_factor": 0.0,
+        "effective_rating": 42.1,
+        "current_streak": 0,
+        "results": [
+          "L",
+          "L"
+        ]
+      },
+      "battle": {
+        "base_elo": 38.1,
+        "form": 0.0,
+        "streak_factor": 0.0,
+        "effective_rating": 42.1,
+        "current_streak": 0,
+        "results": [
+          "L",
+          "L"
+        ]
+      },
+      "experience": 4.0,
+      "total_kvks": 2,
+      "domination_modifier": 0.0,
+      "invasion_modifier": -3.0,
+      "dominations_last_5": 0,
+      "invasions_last_5": 2,
+      "match_history": [
+        "Loss",
+        "Loss"
+      ],
+      "rating_history": [
+        {
+          "kvk": 10,
+          "final_rating": 40.1,
+          "prep_effective": 41.1,
+          "battle_effective": 41.1
+        },
+        {
+          "kvk": 11,
+          "final_rating": 39.1,
+          "prep_effective": 42.1,
+          "battle_effective": 42.1
+        }
+      ]
+    },
+    {
+      "kingdom": 1127,
+      "rank": 1377,
       "final_rating": 39.1,
       "prep": {
         "base_elo": 38.1,
@@ -113946,57 +113997,6 @@
           "final_rating": 39.1,
           "prep_effective": 42.1,
           "battle_effective": 42.1
-        },
-        {
-          "kvk": 11,
-          "final_rating": 39.1,
-          "prep_effective": 42.1,
-          "battle_effective": 42.1
-        }
-      ]
-    },
-    {
-      "kingdom": 1197,
-      "rank": 1377,
-      "final_rating": 39.1,
-      "prep": {
-        "base_elo": 38.1,
-        "form": 0.0,
-        "streak_factor": 0.0,
-        "effective_rating": 42.1,
-        "current_streak": 0,
-        "results": [
-          "L",
-          "L"
-        ]
-      },
-      "battle": {
-        "base_elo": 38.1,
-        "form": 0.0,
-        "streak_factor": 0.0,
-        "effective_rating": 42.1,
-        "current_streak": 0,
-        "results": [
-          "L",
-          "L"
-        ]
-      },
-      "experience": 4.0,
-      "total_kvks": 2,
-      "domination_modifier": 0.0,
-      "invasion_modifier": -3.0,
-      "dominations_last_5": 0,
-      "invasions_last_5": 2,
-      "match_history": [
-        "Loss",
-        "Loss"
-      ],
-      "rating_history": [
-        {
-          "kvk": 10,
-          "final_rating": 40.1,
-          "prep_effective": 41.1,
-          "battle_effective": 41.1
         },
         {
           "kvk": 11,
@@ -114109,7 +114109,7 @@
       ]
     },
     {
-      "kingdom": 1208,
+      "kingdom": 1291,
       "rank": 1380,
       "final_rating": 39.1,
       "prep": {
@@ -114160,7 +114160,7 @@
       ]
     },
     {
-      "kingdom": 1291,
+      "kingdom": 1208,
       "rank": 1381,
       "final_rating": 39.1,
       "prep": {
